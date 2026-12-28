@@ -1,0 +1,45 @@
+---
+title: Duncan Kling
+sortby: Kling, Duncan
+subtitle: Undergrad Student
+program: Electrical Engineering & Physics
+family: Kling
+image: kling_duncan.jpeg
+started: September 2026
+ended: Current
+toc: false
+resources:
+- jun_cv.pdf
+links:
+- icon: website
+  text: email
+  href: mailto:dkling@umass.edu
+- icon: website
+  text: linkedin
+  href: https://www.linkedin.com/in/duncan-kling/
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
+    <li class="breadcrumb-item active">Undergraduate Students</li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+
+{{< include /people/_profile_header.qmd >}}
+
+## Publications & Presentations
+
+## Education
+
+::: {.timeline}
+- [University of Massachusetts Amherst]{.fw-bold} | Amherst, MA, USA<br />
+  B.S. in Electrical Engineering & Physics | Class of 2029 
+:::
+
+
+{{< include /people/_profile_pubs.qmd >}}

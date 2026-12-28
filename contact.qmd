@@ -1,5 +1,5 @@
 ---
-description: "Contact the AffCom Lab: email, office location in Fraser Hall at the University of Kansas, and directions for visitors."
+description: "Contact the TRANSMIT Lab: email, office location in Life Sciences Laboratories at the University of Massachusetts Amherst, and directions for visitors."
 pagetitle: "Contact"
 toc: false
 email-obfuscation: javascript
@@ -16,19 +16,14 @@ email-obfuscation: javascript
 
 ## Visit Us
 
-The AffCom Lab is located in **Fraser Hall Room #455** at the University of Kansas.
+The TRANSMIT Lab is located in **Life Sciences Laboratories ** at the University of Massachusetts Amherst.
 
-> **Street Address:** 1415 Jayhawk Blvd, Lawrence, KS 66044
+> **Street Address:** 240 Thatcher Rd, Amherst, MA 01003
 >
-> **Visitor Parking:** 1218 Mississippi St, Lawrence, KS 66045
+> **Visitor Parking:** 213-237 Thatcher Rd, Amherst, MA 01003
 
 ```{=html}
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3102.5478774799594!2d-95.24574508375895!3d38.95715607956168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87bf6f4b95fc69bd%3A0xae3cf5ffd7e06ef!2sFraser%20Hall%2C%20Lawrence%2C%20KS%2066044!5e0!3m2!1sen!2sus!4v1661872494183!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1884.3331026222297!2d-72.52327920166324!3d42.39355282284021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e6d2777c0ba4a5%3A0x5b3ca744d72b6f68!2sLife%20Sciences%20Laboratory!5e0!3m2!1sen!2sus!4v1793832952914!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 ```
 
-## Email Us
-
-```{=html}
-<script src="https://cdn.form.io/formiojs/formio.embed.js?src=https://ejlffjjksoybevj.form.io/affcomlabcontactform&libs=true"></script>
-```
 

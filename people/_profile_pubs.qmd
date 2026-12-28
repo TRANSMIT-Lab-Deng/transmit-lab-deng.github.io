@@ -11,7 +11,9 @@ fam <- tolower(m$family %||% "")
 giv <- tolower(m$given %||% strsplit(trimws(m$title), " ")[[1]][1])   # given name: `given` field, else the first word of the title
 if (nzchar(fam)) {
   suppressPackageStartupMessages(library(RefManageR))
-  bib <- ReadBib("../../publications.bib", check = FALSE)
+  root <- getwd()
+while (!file.exists(file.path(root, "_quarto.yml")) && dirname(root) != root) root <- dirname(root)
+bib <- ReadBib(file.path(root, "publications.bib"), check = FALSE)
   strip <- function(x) if (is.null(x) || !length(x)) "" else gsub("[{}]", "", as.character(x[[1]]))
   # an author matches when the family name is equal and the first given name is a prefix of ours or vice versa (Jeff ~ Jeffrey)
   is_me <- function(a) {

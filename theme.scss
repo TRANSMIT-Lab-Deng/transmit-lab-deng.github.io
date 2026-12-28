@@ -55,7 +55,7 @@ h1, h2, h3, .h1, .h2, .h3 { letter-spacing: -0.01em; }
 .navbar { border-bottom: 1px solid $line; padding-top: 0.8rem; padding-bottom: 0.8rem; }
 .navbar-brand .navbar-title { font-family: $headings-font-family; font-weight: 600; font-size: 1.25rem; }
 .navbar-brand-logo { position: relative; }
-.navbar-brand .navbar-logo { max-height: 21px; width: 21px; height: 21px; margin-right: 6px; }   // the ring mark
+.navbar-brand .navbar-logo { max-height: 21px; width: 21px; height:21px; margin-right: 6px; }   // the ring mark
 // on hover the arcs grow from both ends until they meet, the seams blend into one colour flow, and the mark scales up a little; the logo is inlined as svg by _navbar-logo.html so the arcs can move (quarto splits the brand into a logo link and a title link, so hover on the container)
 .navbar-brand-logo svg { overflow: visible; transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .navbar-brand-logo svg .arcs path { transition: stroke-dasharray 0.4s ease-in-out, stroke-dashoffset 0.4s ease-in-out; }
@@ -326,3 +326,4 @@ body.ring-expanded #quarto-header { visibility: hidden; }   // the main column h
   .home .q { position: static; }
   .home .name { font-size: 2rem; }
 }
+.navbar-brand img, .navbar-logo { height: 40px !important; width: auto !important; max-width: none !important; max-height: none !important; object-fit: contain !important; clip-path: none !important; }

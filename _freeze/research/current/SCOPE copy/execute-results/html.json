@@ -1,0 +1,15 @@
+{
+  "hash": "d1c20529dff7ee8b6a22b054218e6b82",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: SCOPE\nsortby: SCOPE\nsubtitle: Optical\nprogram: Duncan Kling & Miguel Mireles\nfamily: SCOPE\nimage: project.jpg\nstarted: Fall 2026\nended: Current\ntoc: false\nresources:\n- gray_cv.pdf\nlinks:\n- icon: file-earmark-text\n  text: vitae\n  href: gray_cv.pdf\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"../../index.html\">Home</a></li>\n    <li class=\"breadcrumb-item\"><a href=\"../../research.html\">Research</a></li>\n    <li class=\"breadcrumb-item active\">Current</li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">{{< meta title >}}</li>\n  </ol>\n</nav>\n```\n\n<style>#title-block-header { display: none; }</style>\n\n<header class=\"profile-head\"><img src=\"project.jpg\" alt=\"Photo of SCOPE\"><div class=\"profile-id\"><h1>SCOPE</h1><p class=\"role\">Optical · Duncan Kling &amp; Miguel Mireles<span class=\"when\"> · since Fall 2026</span></p><div class=\"plinks\"><a class=\"plink\" href=\"gray_cv.pdf\"><i class=\"bi bi-file-earmark-text\"></i>vitae</a></div></div></header>\n\n\n## About\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

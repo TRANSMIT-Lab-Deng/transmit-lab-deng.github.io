@@ -1,12 +1,18 @@
 ---
-description: "News and updates from the AffCom Lab at the University of Kansas."
-pagetitle: "News | AffCom Lab"
+description: "News and updates from the TRANSMIT Lab at the University of Massachusetts Amherst."
+pagetitle: "News | TRANSMIT Lab"
 toc: false
 listing:
-  contents: "posts/**/index.qmd"
-  sort: "date desc"
-  type: default
-  categories: true
+  - id: pinned
+    contents: "posts/hiring2026/index.qmd"
+    type: default
+  - id: news
+    contents: "posts/**/index.qmd"
+    exclude:
+      title: "Now Hiring"
+    sort: "date desc"
+    type: default
+    categories: true
 ---
 
 ```{=html}

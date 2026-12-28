@@ -1,5 +1,5 @@
 ---
-description: "All publications by Dr. Jeffrey Girard and the AffCom Lab, organized by year, with abstracts, citations, BibTeX, preprints, and materials."
+description: "All publications by Bin Deng and the TRANSMIT Lab, organized by year, with abstracts, citations, BibTeX, preprints, and materials."
 pagetitle: "Publications"
 toc: false
 bibliography: publications.bib
@@ -23,7 +23,7 @@ execute:
 
 ## Publications
 
-All papers published by Dr. Girard, organized by year. Click a paper's *title* to visit the publisher page. *Abstract*, *Citation*, and *BibTeX* reveal the summary, the APA reference, and the BibTeX entry (click again to close). *Preprint* links to a free author version and *Materials* to an open repository with data and code.
+All papers published by Bin Deng, organized by year. Click a paper's *title* to visit the publisher page. *Abstract*, *Citation*, and *BibTeX* reveal the summary, the APA reference, and the BibTeX entry (click again to close). *Preprint* links to a free author version and *Materials* to an open repository with data and code.
 
 [★ marks work led or co-led by our lab.]{style="font-size:0.9rem; color:#6d675f;"}
 
@@ -66,6 +66,7 @@ get_bibtex <- function(entry) {
     e <- entry
     if (!is.null(e$note)) e$note <- NULL
     if (!is.null(e$Note)) e$Note <- NULL
+    if (!is.null(e$categories)) e$categories <- NULL
     txt <- paste0(utils::toBibtex(e), collapse = "\n")
     txt <- sub(",\\s*\\n?\\s*\\}$", "\n}", txt, perl = TRUE)
     txt <- gsub("\n{3,}", "\n\n", txt)
@@ -237,6 +238,20 @@ rows <- tibble(
   padding: 0; margin: -1px; overflow: hidden;
   clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
+
+/* Years sidebar. The paper list keeps its normal width; on wide screens a script pins the
+   sidebar in the empty space to the right of the cards so it stays put while you scroll. */
+.pub-sidebar { margin: 8px 0 4px; }
+.pub-sidebar .quarto-listing-category { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.pub-sidebar .category { cursor: pointer; white-space: nowrap; }
+.pub-sidebar .category.active { font-weight: 600; }
+.pub-sidebar.floating {
+  position: fixed; top: 80px; width: 170px; margin: 0;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto; overflow-x: hidden;
+}
+.pub-sidebar.floating .quarto-listing-category { display: block; }
+.pub-card[hidden], .year-group[hidden] { display: none !important; }
 ```
 
 ```{=html}
@@ -352,6 +367,57 @@ rows <- tibble(
   window.addEventListener('load', () => { jump(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => setTimeout(jump, 50)); });
   window.addEventListener('hashchange', jump);
 })();
+
+// Pin the Years sidebar just right of the paper list when there's room; otherwise it stays above the list
+function placePubSidebar() {
+  const sb = document.querySelector('.pub-sidebar');
+  const main = document.querySelector('.pubs-main');
+  if (!sb || !main) return;
+  const right = main.getBoundingClientRect().right;
+  const room = window.innerWidth - right - 40;
+  if (room >= 190) {
+    sb.classList.add('floating');
+    sb.style.left = (right + 40) + 'px';
+  } else {
+    sb.classList.remove('floating');
+    sb.style.left = '';
+  }
+}
+window.addEventListener('DOMContentLoaded', placePubSidebar);
+window.addEventListener('load', placePubSidebar);
+window.addEventListener('resize', placePubSidebar);
+
+// Year filter: "All", a single non-numeric year (e.g. In Press), or a 5-year range
+function pubFilterYear(link) {
+  const d = link.dataset;
+  document.querySelectorAll('.pub-cat').forEach(a => {
+    const on = a === link;
+    a.classList.toggle('active', on);
+    a.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  document.querySelectorAll('.year-group').forEach(g => {
+    const title = g.querySelector('.year-title');
+    const y = title ? title.id.replace(/^y-/, '') : '';
+    let show;
+    if (d.all) show = true;
+    else if (d.year !== undefined) show = y === d.year;
+    else { const n = parseInt(y, 10); show = !isNaN(n) && n >= +d.from && n <= +d.to; }
+    g.hidden = !show;
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+document.addEventListener('click', function (evt) {
+  const link = evt.target.closest('.pub-cat');
+  if (!link) return;
+  evt.preventDefault();
+  pubFilterYear(link);
+}, false);
+document.addEventListener('keydown', function (evt) {
+  const link = evt.target.closest && evt.target.closest('.pub-cat');
+  if (!link || (evt.key !== 'Enter' && evt.key !== ' ')) return;
+  evt.preventDefault();
+  pubFilterYear(link);
+}, false);
 </script>
 ```
 
@@ -445,7 +511,48 @@ groups <- lapply(years, function(y) {
   )
 })
 
-browsable(tags$div(groups))
+# Years sidebar: papers grouped into 5-year ranges (2021-2025, 2016-2020, ...), newest first, with counts.
+# Years that aren't numbers (e.g. "in press") get their own entry at the top.
+year_bins <- rows |>
+  mutate(yr = suppressWarnings(as.integer(year))) |>
+  filter(!is.na(yr)) |>
+  mutate(from = ((yr - 1) %/% 5) * 5 + 1, to = from + 4) |>
+  count(from, to, name = "n") |>
+  arrange(desc(from))
+
+other_years <- rows |>
+  filter(is.na(suppressWarnings(as.integer(year)))) |>
+  count(year, name = "n")
+
+year_link <- function(label, n, active = FALSE, ...) {
+  tags$div(
+    class = if (active) "category pub-cat active" else "category pub-cat",
+    role = "button", tabindex = "0",
+    `aria-pressed` = if (active) "true" else "false",
+    ...,
+    label, " ", tags$span(class = "quarto-category-count", sprintf("(%d)", n))
+  )
+}
+
+sidebar <- tags$aside(
+  class = "pub-sidebar", `aria-label` = "Filter publications by year",
+  tags$h5(class = "quarto-listing-category-title", "Years"),
+  tags$div(
+    class = "quarto-listing-category category-default",
+    year_link("All", nrow(rows), active = TRUE, `data-all` = "true"),
+    lapply(seq_len(nrow(other_years)), function(i)
+      year_link(str_to_title(other_years$year[i]), other_years$n[i], `data-year` = other_years$year[i])),
+    lapply(seq_len(nrow(year_bins)), function(i)
+      year_link(paste0(year_bins$from[i], "\u2013", year_bins$to[i]), year_bins$n[i],
+                `data-from` = year_bins$from[i], `data-to` = year_bins$to[i]))
+  )
+)
+
+browsable(tags$div(
+  class = "pubs-layout",
+  sidebar,
+  tags$div(class = "pubs-main", groups)
+))
 ```
 
 ```{r}
@@ -484,3 +591,4 @@ ld <- list(
 )
 tags$script(type = "application/ld+json", HTML(jsonlite::toJSON(ld, auto_unbox = TRUE, pretty = FALSE)))
 ```
+

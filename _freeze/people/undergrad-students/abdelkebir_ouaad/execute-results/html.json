@@ -1,0 +1,17 @@
+{
+  "hash": "5c5d02d20c080ec628bd39d7696fdc8c",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: Ouaad Abdelkebir\nsortby: Abdelkebir, Ouaad\nsubtitle: Undergrad Student\nprogram: Biomedical Engineering\nfamily: Abdelkebir\nimage: abdelkebir_ouaad.jpeg\nstarted: September 2026\nended: Current\ntoc: false\nresources:\n- gray_cv.pdf\nlinks:\n- icon: website\n  text: email\n  href: mailto:ouaadabdelke@umass.edu\n- icon: website\n  text: linkedin\n  href: https://www.linkedin.com/in/ouaad-abdelkebir-3a1540227/\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"../../index.html\">Home</a></li>\n    <li class=\"breadcrumb-item\"><a href=\"../../people.html\">People</a></li>\n    <li class=\"breadcrumb-item active\">Undergraduate Students</li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">{{< meta title >}}</li>\n  </ol>\n</nav>\n```\n\n<style>#title-block-header { display: none; }</style>\n\n<header class=\"profile-head\"><img src=\"abdelkebir_ouaad.jpeg\" alt=\"Photo of Ouaad Abdelkebir\"><div class=\"profile-id\"><h1>Ouaad Abdelkebir</h1><p class=\"role\">Undergrad Student · Biomedical Engineering<span class=\"when\"> · since September 2026</span></p><div class=\"plinks\"><a class=\"plink\" href=\"mailto:ouaadabdelke@umass.edu\"><i class=\"bi bi-website\"></i>email</a><a class=\"plink\" href=\"https://www.linkedin.com/in/ouaad-abdelkebir-3a1540227/\" target=\"_blank\" rel=\"noopener\"><i class=\"bi bi-website\"></i>linkedin</a></div></div></header>\n\n\n## Publications & Presentations\n\n\n## Education\n\n::: {.timeline}\n- [University of Massachusetts Amherst]{.fw-bold} | Amherst, MA, USA<br />\n  B.S. in Biomedical Engineering | Class of 2028\n:::\n\n\n\n\n",
+    "supporting": [
+      "abdelkebir_ouaad_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,12 @@
+---
+title: "New Lab Members"
+description: "Duncan Kling, Ouaad Abdelkebir, Jessica Gelbstein, and Priya Sharma join the TRANSMIT Lab."
+author: "Bin Deng"
+date: "2026-11-01"
+image: newlabmembers.jpg
+draft: false
+categories:
+  - announcement
+---
+
+Description...

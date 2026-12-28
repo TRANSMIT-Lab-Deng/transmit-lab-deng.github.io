@@ -1,0 +1,46 @@
+---
+title: Jessica Gelbstein
+sortby: Gelbstein, Jessica
+subtitle: Undergrad Student
+program: Biomedical Engineering
+family: Gelbstein
+image: gelbstein_jessica.jpg
+started: October 2026
+ended: Current
+toc: false
+resources:
+- gray_cv.pdf
+links:
+- icon: website
+  text: email
+  href: mailto:jgelbstein@umass.edu
+- icon: website
+  text: linkedin
+  href: https://www.linkedin.com/in/jessica-gelbstein/
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
+    <li class="breadcrumb-item active">Undergraduate Students</li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+
+{{< include /people/_profile_header.qmd >}}
+
+## Publications & Presentations
+
+
+## Education
+
+::: {.timeline}
+- [University of Massachusetts Amherst]{.fw-bold} | Amherst, MA, USA<br />
+  B.S. in Biomedical Engineering | Class of 2028
+:::
+
+
+{{< include /people/_profile_pubs.qmd >}}

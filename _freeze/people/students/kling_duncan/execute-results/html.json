@@ -1,0 +1,15 @@
+{
+  "hash": "7ef1d6d5aba0c89557c6327df5c1c3f7",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: Duncan Kling\nsortby: Kling, Duncan\nsubtitle: Undergrad Student\nprogram: Electrical Engineering & Physics\nfamily: Kling\nimage: kling_duncan.jpg\nstarted: Fall 2026\nended: Current\ntoc: false\nresources:\n- jun_cv.pdf\nlinks:\n- icon: website\n  text: email\n  href: mailto:dkling@umass.edu\n- icon: website\n  text: linkedin\n  href: https://www.linkedin.com/in/duncan-kling/\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"../../index.html\">Home</a></li>\n    <li class=\"breadcrumb-item\"><a href=\"../../people.html\">People</a></li>\n    <li class=\"breadcrumb-item active\">Graduate Students</li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">{{< meta title >}}</li>\n  </ol>\n</nav>\n```\n\n<style>#title-block-header { display: none; }</style>\n\n<header class=\"profile-head\"><img src=\"kling_duncan.jpg\" alt=\"Photo of Duncan Kling\"><div class=\"profile-id\"><h1>Duncan Kling</h1><p class=\"role\">Undergrad Student · Electrical Engineering &amp; Physics<span class=\"when\"> · since Fall 2026</span></p><div class=\"plinks\"><a class=\"plink\" href=\"mailto:dkling@umass.edu\"><i class=\"bi bi-website\"></i>email</a><a class=\"plink\" href=\"https://www.linkedin.com/in/duncan-kling/\" target=\"_blank\" rel=\"noopener\"><i class=\"bi bi-website\"></i>linkedin</a></div></div></header>\n\n\n## Publications & Presentations\n\n## Education\n\n::: {.timeline}\n- [University of Massachusetts Amherst]{.fw-bold} | Amherst, MA, USA<br />\n  B.S. in Electrical Engineering & Physics | Class of 2027 \n:::\n\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

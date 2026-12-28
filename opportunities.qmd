@@ -1,5 +1,5 @@
 ---
-description: "How to join the AffCom Lab at the University of Kansas as a graduate student, undergraduate research assistant, or collaborator."
+description: "How to join the TRANSMIT Lab at the University of Massachusetts Amherst as a graduate student, undergraduate research assistant, or collaborator."
 pagetitle: "Opportunities"
 toc: false
 ---
@@ -15,7 +15,7 @@ toc: false
 
 ## Join the Lab
 
-We welcome students and researchers who want to combine psychology with computational and quantitative methods. Pick the path that fits you.
+We welcome students with backgrounds in Biomedical Engineering, Physics, Electrical Engineering, or a closely related discipline. Join us to develop next-generation biomedical imaging technologies and translate engineering innovation into better patient care.
 
 ::: {.opp-card .opp-ug}
 ::: {.opp-side}
@@ -24,7 +24,7 @@ We welcome students and researchers who want to combine psychology with computat
 Learn research by doing it, earn credit, and build toward a thesis.
 
 ```{=html}
-<div class="btns"><a class="primary" href="mailto:jmgirard@ku.edu">Apply now</a></div>
+<div class="btns"><a class="primary" href="mailto:bindeng@umass.edu">Apply now</a></div>
 ```
 :::
 ::: {.opp-body}
@@ -43,11 +43,11 @@ Honors students may complete a senior thesis under Dr. Girard's supervision; man
 Doctoral training in the BBQ and CPS concentrations.
 
 ```{=html}
-<div class="btns"><a class="primary" href="https://psychology.ku.edu/psychology-graduate-program">Learn more</a></div>
+<div class="btns"><a class="primary" href="https://www.umass.edu/graduate/academics/biomedical-engineering">Learn more</a></div>
 ```
 :::
 ::: {.opp-body}
-[KU Psychology](https://psychology.ku.edu/psychology-graduate-program) grants PhDs in three concentrations: Brain, Behavior, and Quantitative Science (BBQ); Clinical Psychological Science (CPS); and Social Psychology. There is no terminal master's degree, and CPS focuses on adult psychopathology.
+[UMass Amherst Biomedical Engineering](https://www.umass.edu/graduate/academics/biomedical-engineering) grants PhDs in three concentrations: Brain, Behavior, and Quantitative Science (BBQ); Clinical Psychological Science (CPS); and Social Psychology. There is no terminal master's degree, and CPS focuses on adult psychopathology.
 
 Dr. Girard advises students in BBQ and CPS and is a strong match for students whose interests span both, such as clinical students drawn to advanced methods or quantitative students drawn to medical applications.
 
@@ -62,7 +62,7 @@ Students take coursework in the department, do research in the lab, and contribu
 Positions open as funding permits.
 
 ```{=html}
-<div class="btns"><a href="mailto:jmgirard@ku.edu">Ask about openings</a></div>
+<div class="btns"><a href="mailto:bindeng@umass.edu">Ask about openings</a></div>
 ```
 :::
 ::: {.opp-body}

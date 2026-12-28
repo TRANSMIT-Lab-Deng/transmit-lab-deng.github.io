@@ -1,0 +1,17 @@
+{
+  "hash": "e0a9672d2a21b2cd32eaf021569d1a8a",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: Jessica Gelbstein\nsortby: Gelbstein, Jessica\nsubtitle: Undergrad Student\nprogram: Biomedical Engineering\nfamily: Gelbstein\nimage: gelbstein_jessica.jpg\nstarted: October 2026\nended: Current\ntoc: false\nresources:\n- gray_cv.pdf\nlinks:\n- icon: website\n  text: email\n  href: mailto:jgelbstein@umass.edu\n- icon: website\n  text: linkedin\n  href: https://www.linkedin.com/in/jessica-gelbstein/\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"../../index.html\">Home</a></li>\n    <li class=\"breadcrumb-item\"><a href=\"../../people.html\">People</a></li>\n    <li class=\"breadcrumb-item active\">Undergraduate Students</li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">{{< meta title >}}</li>\n  </ol>\n</nav>\n```\n\n<style>#title-block-header { display: none; }</style>\n\n<header class=\"profile-head\"><img src=\"gelbstein_jessica.jpg\" alt=\"Photo of Jessica Gelbstein\"><div class=\"profile-id\"><h1>Jessica Gelbstein</h1><p class=\"role\">Undergrad Student · Biomedical Engineering<span class=\"when\"> · since October 2026</span></p><div class=\"plinks\"><a class=\"plink\" href=\"mailto:jgelbstein@umass.edu\"><i class=\"bi bi-website\"></i>email</a><a class=\"plink\" href=\"https://www.linkedin.com/in/jessica-gelbstein/\" target=\"_blank\" rel=\"noopener\"><i class=\"bi bi-website\"></i>linkedin</a></div></div></header>\n\n\n## Publications & Presentations\n\n\n## Education\n\n::: {.timeline}\n- [University of Massachusetts Amherst]{.fw-bold} | Amherst, MA, USA<br />\n  B.S. in Biomedical Engineering | Class of 2028\n:::\n\n\n\n\n",
+    "supporting": [
+      "gelbstein_jessica_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

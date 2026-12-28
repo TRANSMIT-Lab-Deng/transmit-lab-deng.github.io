@@ -1,7 +1,12 @@
 ---
-description: "Research areas and funded projects of the AffCom Lab: communicative behavior, mental health, social interaction, research methodology, and computational tools."
+description: "Research areas and funded projects of the TRANSMIT Lab: communicative behavior, mental health, social interaction, research methodology, and computational tools."
 pagetitle: "Research"
 toc: false
+listing:
+  - id: research
+    contents: "research/researchthemes/*.qmd"
+    template: people/_card.ejs
+    sort: sortby
 ---
 
 ```{=html}
@@ -13,86 +18,63 @@ toc: false
 </nav>
 ```
 
-## Research Framework
+## Research
 
-{{< include _framework.qmd >}}
+Our research integrates optical imaging, magnetic
+resonance elastography, computational modeling,
+and advanced image analysis to characterize
+vascular, metabolic, and biomechanical tissue
+properties. Click a research theme to learn more.
 
-### Substantive Areas
-
-Our substantive work asks how people communicate emotion and relate to one another, and what this means for mental health. It spans three areas. In studying **communicative behavior**, we investigate verbal behavior (syntax, semantics, and discourse) and nonverbal behavior (facial expression, vocal behavior, and gesture and body motion). In studying **social interaction**, we investigate interpersonal dynamics (change over time, regulation, and how people influence one another) and social perception (how people read one another, and how cultural, relational, and situational context shapes what they see). In studying **mental health**, we investigate clinical assessment (symptoms, diagnosis, and flourishing) and clinical mechanisms (treatment process, outcomes, and health behavior).
-
-### Methodological Foundation
-
-Supporting these areas is a wide foundation of interdisciplinary methods. **Research methodology** covers statistical modeling (Bayesian estimation, multilevel modeling, and simulation) and research practice (measure validation, reproducibility, and tutorials). **Computational tools** cover artificial intelligence (behavior sensing through computer vision, signal processing, and natural language processing; machine learning; and large language models) and open resources (research software, research databases, and education resources).
-
-## Research Funding
-
-### Current Funding
-
-::: {.grant-list}
-::: {.grant-card}
-[R34]{.grant-tag} Developing and Evaluating a Firefighter Self-Administered Neurostimulation Intervention for Traumatic Stress to Reduce Alcohol Use
-
-[[National Institutes of Health (NIAAA)]{.grant-funder} [05/2026 -- 04/2029]{.grant-when}]{.grant-line}[Sprunger (PI), Co-I: **Girard**]{.grant-people}
+::: {.research}
+:::{#research}
+:::
 :::
 
-::: {.grant-card}
-[DoD]{.grant-tag} Assessment of Eating Disorder and Comorbidity Risk and Resilience in Recent Military Enlistees
-
-[[Department of Defense]{.grant-funder} [04/2025 -- 03/2027]{.grant-when}]{.grant-line}[Forbush (PI), Co-I: **Girard**]{.grant-people}
-:::
-
-::: {.grant-card}
-[R34]{.grant-tag} Building Healthy Eating and Self-Esteem Together for University Students (BEST-U): A Pilot Randomized Controlled Trial of an mHealth Intervention for Binge-Spectrum Disorders
-
-[[National Institutes of Health (NIMH)]{.grant-funder} [01/2025 -- 12/2027]{.grant-when}]{.grant-line}[Forbush, Christensen-Pacella (PIs), Co-I: **Girard**]{.grant-people}
-:::
-
-::: {.grant-card}
-[P20]{.grant-tag} COBRE Computational Assessment of Communicative Behaviors in Posttraumatic Stress
-
-[[National Institutes of Health (COBRE)]{.grant-funder} [01/2025 -- 12/2026]{.grant-when}]{.grant-line}[**Girard** (PI)]{.grant-people}
-:::
-
-:::
-
-### Completed Funding
-
-::: {.grant-list .completed}
-::: {.grant-card}
-[R01]{.grant-tag} Context-Adaptive Multimodal Informatics for Psychiatric Discharge Planning
-
-[[National Institutes of Health (NIMH)]{.grant-funder} [04/2021 -- 02/2025]{.grant-when}]{.grant-line}[Baker (PI), Co-Is: **Girard**, Morency]{.grant-people}
-:::
-
-::: {.grant-card}
-[NSF]{.grant-tag} Kansas Data Science Training Pathways | An Integrated Model
-
-[[National Science Foundation (EPSCoR REI)]{.grant-funder} [01/2024 -- 12/2024]{.grant-when}]{.grant-line}[**Girard** (PI)]{.grant-people}
-:::
-
-::: {.grant-card}
-[Google]{.grant-tag} Novel Scalable Mental Health Screening Procedures on Ubiquitous Sensing Devices
-
-[[Googler-Initiated Grant]{.grant-funder} [11/2022]{.grant-when}]{.grant-line}[**Girard** (PI)]{.grant-people}
-:::
-
-::: {.grant-card}
-[R21]{.grant-tag} Multimodal Dynamics of Parent-Child Interactions and Suicide Risk
-
-[[National Institutes of Health (NIMH)]{.grant-funder} [09/2022 -- 07/2023]{.grant-when}]{.grant-line}[Burke (PI), Co-Is: **Girard**, Li, Morency]{.grant-people}
-:::
-
-::: {.grant-card}
-[PHDA]{.grant-tag} Towards Automated Multimodal Behavioral Screening for Depression
-
-[[Pittsburgh Health Data Alliance (CMLH)]{.grant-funder} [03/2019 -- 02/2021]{.grant-when}]{.grant-line}[Morency (PI), Co-I: **Girard**]{.grant-people}
-:::
-
-::: {.grant-card}
-[NSF]{.grant-tag} Dyadic Behavior Informatics for Psychotherapy Process and Outcome
-
-[[National Science Foundation (IIS, SCH)]{.grant-funder} [09/2020 -- 08/2022]{.grant-when}]{.grant-line}[Cohn, Morency, Swartz (PIs), Co-Is: Bylsma, Fournier, **Girard**]{.grant-people}
-:::
-
-:::
+```{=html}
+<style>
+/* Research cards: one per row, full width, image on the left like the Lab Director card */
+.quarto-listing .list.grid,
+.quarto-listing [class*="-grid"] {
+  grid-template-columns: 1fr !important;
+}
+.quarto-listing .list.grid > * {
+  grid-column: 1 / -1 !important;
+}
+.quarto-listing .card,
+.quarto-listing [class*="-card"] {
+  max-width: none !important;
+  width: 100%;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch;
+  overflow: hidden;
+}
+/* image area: fixed width on the left */
+.quarto-listing .card > :first-child,
+.quarto-listing [class*="-card"] > :first-child {
+  flex: 0 0 160px;
+  width: 160px !important;
+  height: 160px !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.quarto-listing .card img,
+.quarto-listing [class*="-card"] img {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none;
+  object-fit: cover;
+}
+/* text area: fills the rest and sits in the middle */
+.quarto-listing .card > :last-child,
+.quarto-listing [class*="-card"] > :last-child {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px 22px;
+}
+</style>
+```

@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.20">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Alumni – AffCom Lab</title>
+<title>Alumni – TRANSMIT Lab</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -30,23 +30,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="../images/transmitlabwhite.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-07c77e3ae86887e392b69fa54eaec7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6de67de1a6363adad3d69568797575d6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,6 +75,91 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-undergrad-students .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-undergrad-students'] = new List('listing-undergrad-students', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-grad-students .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-grad-students'] = new List('listing-grad-students', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-postdoc-fellows .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-execute','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-sortby','listing-subtitle','listing-program','listing-family','listing-image','listing-started','listing-ended','listing-toc','listing-resources','listing-links','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-sortby","listing-subtitle","listing-program","listing-family","listing-image","listing-started","listing-ended","listing-toc","listing-resources","listing-links","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-postdoc-fellows'] = new List('listing-postdoc-fellows', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-K5TXS64QLN"></script>
 
 <script type="text/javascript">
@@ -83,19 +169,47 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
 </script>
-<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
 
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <meta property="og:title" content="Alumni">
-<meta property="og:description" content="The Affective Communication &amp; Computing Lab at the University of Kansas develops, validates, and applies computational methods to study emotion, interpersonal communication, and mental health.">
-<meta property="og:image" content="https://affcom.ku.edu/people/img/share.png">
-<meta property="og:site_name" content="AffCom Lab">
+<meta property="og:image" content="https://transmit.uma.edu/people/alumni/apostdoc/mireles_miguel.jpg">
+<meta property="og:site_name" content="TRANSMIT Lab">
+<meta property="og:image:alt" content="Photo of Miguel Mireles">
 <meta name="twitter:title" content="Alumni">
-<meta name="twitter:description" content="The Affective Communication &amp; Computing Lab at the University of Kansas develops, validates, and applies computational methods to study emotion, interpersonal communication, and mental health.">
-<meta name="twitter:image" content="https://affcom.ku.edu/people/img/share.png">
-<meta name="twitter:creator" content="@jeffreymgirard">
+<meta name="twitter:image" content="https://transmit.uma.edu/people/alumni/apostdoc/mireles_miguel.jpg">
+<meta name="twitter:creator" content="@bindeng">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Photo of Miguel Mireles">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -106,11 +220,11 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../img/logo.svg" alt="AffCom Lab ring mark" class="navbar-logo light-content">
-    <img src="../img/logo.svg" alt="AffCom Lab ring mark" class="navbar-logo dark-content">
+    <img src="../images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo light-content">
+    <img src="../images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">AffCom Lab</span>
+    <span class="navbar-title">TRANSMIT Lab</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -167,132 +281,71 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
 
 <nav aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
-    <li class="breadcrumb-item"><a href="../people.html">People</a></li>
-    <li class="breadcrumb-item active" aria-current="page">Alumni</li>
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
+    <li class="breadcrumb-item active">Alumni</li>
   </ol>
 </nav>
 <section id="alumni" class="level2">
 <h2 class="anchored" data-anchor-id="alumni">Alumni</h2>
-<p>Former members of the lab, by role, with the terms they were with us.</p>
-<section id="postdoctoral-fellows-1" class="level3">
-<h3 class="anchored" data-anchor-id="postdoctoral-fellows-1">Postdoctoral Fellows <span class="count">1</span></h3>
-<ul class="alumni-list">
-<li>
-<span class="name">Brett Welch</span><span class="years">Fall 2024 – Summer 2025</span>
-</li>
-</ul>
+<section id="undergraduate-students" class="level3">
+<h3 class="anchored" data-anchor-id="undergraduate-students">Undergraduate Students</h3>
+<div class="undergrad-students">
+<div id="listing-undergrad-students" class="quarto-listing quarto-listing-container-custom">
+<div class="people-grid">
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</div>
 </section>
-<section id="masters-students-1" class="level3">
-<h3 class="anchored" data-anchor-id="masters-students-1">Master’s Students <span class="count">1</span></h3>
-<ul class="alumni-list">
-<li>
-<span class="name">Mahitha Reddy Bayyapu</span><span class="years">Spring 2023 – Summer 2023</span>
-</li>
-</ul>
+<section id="graduate-students" class="level3">
+<h3 class="anchored" data-anchor-id="graduate-students">Graduate Students</h3>
+<div class="grad-students">
+<div id="listing-grad-students" class="quarto-listing quarto-listing-container-custom">
+<div class="people-grid">
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</div>
 </section>
-<section id="honors-research-assistants-6" class="level3">
-<h3 class="anchored" data-anchor-id="honors-research-assistants-6">Honors Research Assistants <span class="count">6</span></h3>
-<ul class="alumni-list">
-<li>
-<span class="name">Jimin Yoo</span><span class="years">Fall 2023 – Spring 2026</span>
-</li>
-<li>
-<span class="name">Helenna Shcherbinin</span><span class="years">Fall 2023 – Spring 2025</span>
-</li>
-<li>
-<span class="name">Wanheng Li</span><span class="years">Spring 2021 – Fall 2022</span>
-</li>
-<li>
-<span class="name">Aubrey Dick</span><span class="years">Spring 2021 – Spring 2022</span>
-</li>
-<li>
-<span class="name">Laura Logan</span><span class="years">Fall 2020 – Spring 2022</span>
-</li>
-<li>
-<span class="name">Miguel Rivera Jr.</span><span class="years">Spring 2021 – Spring 2022</span>
-</li>
-</ul>
-</section>
-<section id="research-assistants-23" class="level3">
-<h3 class="anchored" data-anchor-id="research-assistants-23">Research Assistants <span class="count">23</span></h3>
-<ul class="alumni-list">
-<li>
-<span class="name">Sasha Sharman</span><span class="years">Fall 2025 – Spring 2026</span>
-</li>
-<li>
-<span class="name">Alexander O’Dell</span><span class="years">Fall 2024 – Spring 2025</span>
-</li>
-<li>
-<span class="name">Andrew Dennis</span><span class="years">Spring 2024 – Spring 2025</span>
-</li>
-<li>
-<span class="name">Emily Kirk</span><span class="years">Fall 2024 – Spring 2025</span>
-</li>
-<li>
-<span class="name">Felix Gabay</span><span class="years">Spring 2025</span>
-</li>
-<li>
-<span class="name">Isabella Ferguson</span><span class="years">Spring 2023 – Spring 2025</span>
-</li>
-<li>
-<span class="name">Mattias Brohl</span><span class="years">Fall 2024 – Spring 2025</span>
-</li>
-<li>
-<span class="name">Saeid Reza Mohammadipour</span><span class="years">Fall 2023 – Spring 2025</span>
-</li>
-<li>
-<span class="name">Tae Gyu Kang</span><span class="years">Spring 2023 – Spring 2024</span>
-</li>
-<li>
-<span class="name">Anna Swift</span><span class="years">Fall 2022 – Fall 2023</span>
-</li>
-<li>
-<span class="name">Abdulhamed Aleesa</span><span class="years">Fall 2022 – Spring 2023</span>
-</li>
-<li>
-<span class="name">Heeral Patel</span><span class="years">Fall 2021 – Spring 2023</span>
-</li>
-<li>
-<span class="name">Mallory Folsom</span><span class="years">Fall 2020 – Spring 2023</span>
-</li>
-<li>
-<span class="name">Dulguun Amgalanbaatar</span><span class="years">Fall 2022</span>
-</li>
-<li>
-<span class="name">Emma Johnson</span><span class="years">Fall 2020 – Spring 2022</span>
-</li>
-<li>
-<span class="name">Taylor Iskalis</span><span class="years">Fall 2020 – Spring 2022</span>
-</li>
-<li>
-<span class="name">Yutian Liu</span><span class="years">Fall 2021 – Spring 2022</span>
-</li>
-<li>
-<span class="name">Addison White</span><span class="years">Fall 2020 – Fall 2021</span>
-</li>
-<li>
-<span class="name">Lauryn Sall</span><span class="years">Spring 2021 – Fall 2021</span>
-</li>
-<li>
-<span class="name">Leo Niehorster-Cook</span><span class="years">Fall 2021</span>
-</li>
-<li>
-<span class="name">Rebecca Bachmuth</span><span class="years">Spring 2021</span>
-</li>
-<li>
-<span class="name">Sara Oberg</span><span class="years">Fall 2020 – Spring 2021</span>
-</li>
-<li>
-<span class="name">Kathleen Dankof</span><span class="years">Fall 2020</span>
-</li>
-</ul>
+<section id="postdoctoral-fellows" class="level3">
+<h3 class="anchored" data-anchor-id="postdoctoral-fellows">Postdoctoral Fellows</h3>
+<div class="postdoc-fellows">
+<div id="listing-postdoc-fellows" class="quarto-listing quarto-listing-container-custom">
+<div class="people-grid">
+<div class="person-card">
+<div class="pc-photo">
+<img src="../people/alumni/apostdoc/mireles_miguel.jpg" alt="Photo of Miguel Mireles">
+</div>
+<div class="pc-text">
+<div class="pc-name">
+<a href="../people/alumni/apostdoc/mireles_miguel.html">Miguel Mireles</a>
+</div>
+<div class="pc-role">
+Postdoc Fellow
+</div>
+<div class="pc-prog">
+Electrical Engineering
+</div>
+<div class="pc-since">
+Since September 2026
+</div>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</div>
+
 
 
 </section>
 </section>
 
 </main> <!-- /main -->
+<!--
 <script>
 // Replace the navbar logo image with the svg itself so its arcs can animate on hover (see theme.scss).
 (async () => {
@@ -306,6 +359,7 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
   } catch (e) { /* keep the image */ }
 })();
 </script>
+-->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -379,7 +433,7 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/affcom\.ku\.edu");
+        var filterRegex = new RegExp("https:\/\/transmit\.uma\.edu");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -710,10 +764,10 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Jeffrey Girard</p>
+<p><img src="../images/umass.jpg" alt="University of Massachusetts Amherst" class="footer-logo"></p>
 </div>   
     <div class="nav-footer-center">
-<p>Affective Communication &amp; Computing Lab<br>Fraser Hall 455, University of Kansas, Lawrence, KS</p>
+<p>TRANSMIT Lab<br>Life Sciences Laboratories<br>University of Massachusetts Amherst<br>© 2026 Bin Deng</p>
 </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
@@ -724,7 +778,7 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
     </a>
   </li>  
     <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/jmgirard/affcomlab">
+    <a class="nav-link" href="https://github.com/TRANSMIT-Lab-Deng">
       <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
     </a>

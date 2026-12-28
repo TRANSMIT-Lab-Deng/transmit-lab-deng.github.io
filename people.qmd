@@ -1,5 +1,5 @@
 ---
-description: "Meet the AffCom Lab at the University of Kansas: director Jeffrey Girard, graduate students, research assistants, and alumni."
+description: "Meet the TRANSMIT Lab at the University of Massachusetts Amherst: director Bin Deng, graduate students, undergraduate students, collaborators, and alumni."
 pagetitle: "People"
 toc: false
 listing:
@@ -7,10 +7,14 @@ listing:
     contents: "people/staff/*.qmd"
     template: people/_card.ejs
     sort: sortby
-  - id: students
+  - id: undergrad-students
     contents:
-      - "people/cps/*.qmd"
-      - "people/bbq/*.qmd"
+      - people/undergrad-students/*.qmd
+    template: people/_card.ejs
+    sort: sortby
+  - id: grad-students
+    contents:
+      - people/grad-students/*.qmd
     template: people/_card.ejs
     sort: sortby
 ---
@@ -26,7 +30,7 @@ listing:
 
 ## People
 
-A small group with a wide reach: psychologists, statisticians, and computer scientists working on one set of questions. Click a person for their profile and publications.
+A small group with a wide reach working on one set of questions. Click a person for their profile and publications.
 
 ### Lab Director
 
@@ -35,11 +39,18 @@ A small group with a wide reach: psychologists, statisticians, and computer scie
 :::
 :::
 
+### Undergraduate Students
+
+::: {.student}
+:::{#undergrad-students}
+:::
+:::
+
 ### Graduate Students
 
-Students join the lab through the Clinical Psychological Science (CPS) and Brain, Behavior, and Quantitative Science (BBQ) doctoral programs.
-
-:::{#students}
+::: {.student}
+:::{#grad-students}
+:::
 :::
 
 ```{r assistants}
@@ -61,6 +72,19 @@ if (nrow(assistants) > 0) {   # the section appears only when the lab has resear
 #| echo: false
 #| results: asis
 al <- read.csv("people/alumni.csv")
-cat(sprintf('<p>%d people have been part of the lab since 2020, from honors students to a postdoctoral fellow.</p>
+cat(sprintf('<p>%d people have been part of the lab since 2026.</p>
 <p><a class="alumni-link" href="people/alumni.html">See all alumni &rarr;</a></p>', nrow(al)))
+```
+
+```{=html}
+<style>
+/* Lab Director card spans the full width of the page */
+.director .people-grid {
+  grid-template-columns: 1fr !important;
+}
+.director .person-card {
+  max-width: none !important;
+  width: 100%;
+}
+</style>
 ```

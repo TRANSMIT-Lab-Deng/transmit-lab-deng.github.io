@@ -2,13 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.20">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Meet the AffCom Lab at the University of Kansas: director Jeffrey Girard, graduate students, research assistants, and alumni.">
+<meta name="description" content="Meet the TRANSMIT Lab at the University of Massachusetts Amherst: director Bin Deng, graduate students, undergraduate students, collaborators, and alumni.">
 
-<title>People – AffCom Lab</title>
+<title>People – TRANSMIT Lab</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -31,13 +31,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./img/favicon.svg" rel="icon" type="image/svg+xml">
+<link href="./images/transmitlabwhite.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
@@ -46,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-07c77e3ae86887e392b69fa54eaec7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6de67de1a6363adad3d69568797575d6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-execute','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-sortby','listing-subtitle','listing-program','listing-family','listing-image','listing-started','listing-toc','listing-resources','listing-pubs','listing-pubs_first','listing-pubs_recent','listing-pubs_max','listing-links','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-sortby','listing-subtitle','listing-program','listing-image','listing-toc','listing-resources','listing-pubs','listing-pubs_first','listing-pubs_recent','listing-pubs_max','listing-links','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-execute","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-sortby","listing-subtitle","listing-program","listing-family","listing-image","listing-started","listing-toc","listing-resources","listing-pubs","listing-pubs_first","listing-pubs_recent","listing-pubs_max","listing-links","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-sortby","listing-subtitle","listing-program","listing-image","listing-toc","listing-resources","listing-pubs","listing-pubs_first","listing-pubs_recent","listing-pubs_max","listing-links","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -108,7 +107,7 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-students .list');
+    const listingTargetEl = window.document.querySelector('#listing-undergrad-students .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -121,7 +120,35 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-students'] = new List('listing-students', options);
+    window['quarto-listings']['listing-undergrad-students'] = new List('listing-undergrad-students', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-grad-students .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-execute','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-sortby','listing-subtitle','listing-program','listing-family','listing-image','listing-started','listing-ended','listing-toc','listing-resources','listing-links','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-sortby","listing-subtitle","listing-program","listing-family","listing-image","listing-started","listing-ended","listing-toc","listing-resources","listing-links","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-grad-students'] = new List('listing-grad-students', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -143,8 +170,7 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
 </script>
-<link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="./img/apple-touch-icon.png">
+
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -177,16 +203,16 @@ window.Quarto = {
 </script>
 
 <meta property="og:title" content="People">
-<meta property="og:description" content="Meet the AffCom Lab at the University of Kansas: director Jeffrey Girard, graduate students, research assistants, and alumni.">
-<meta property="og:image" content="https://affcom.ku.edu/people/staff/girard_jeffrey.jpg">
-<meta property="og:site_name" content="AffCom Lab">
-<meta property="og:image:alt" content="Photo of Jeffrey Girard">
+<meta property="og:description" content="Meet the TRANSMIT Lab at the University of Massachusetts Amherst: director Bin Deng, graduate students, undergraduate students, collaborators, and alumni.">
+<meta property="og:image" content="https://transmit.uma.edu/people/staff/deng_bin.jpg">
+<meta property="og:site_name" content="TRANSMIT Lab">
+<meta property="og:image:alt" content="Photo of Bin Deng">
 <meta name="twitter:title" content="People">
-<meta name="twitter:description" content="Meet the AffCom Lab at the University of Kansas: director Jeffrey Girard, graduate students, research assistants, and alumni.">
-<meta name="twitter:image" content="https://affcom.ku.edu/people/staff/girard_jeffrey.jpg">
-<meta name="twitter:creator" content="@jeffreymgirard">
+<meta name="twitter:description" content="Meet the TRANSMIT Lab at the University of Massachusetts Amherst: director Bin Deng, graduate students, undergraduate students, collaborators, and alumni.">
+<meta name="twitter:image" content="https://transmit.uma.edu/people/staff/deng_bin.jpg">
+<meta name="twitter:creator" content="@bindeng">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image:alt" content="Photo of Jeffrey Girard">
+<meta name="twitter:image:alt" content="Photo of Bin Deng">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -197,11 +223,11 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./img/logo.svg" alt="AffCom Lab ring mark" class="navbar-logo light-content">
-    <img src="./img/logo.svg" alt="AffCom Lab ring mark" class="navbar-logo dark-content">
+    <img src="./images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo light-content">
+    <img src="./images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">AffCom Lab</span>
+    <span class="navbar-title">TRANSMIT Lab</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -264,7 +290,7 @@ window.Quarto = {
 </nav>
 <section id="people" class="level2">
 <h2 class="anchored" data-anchor-id="people">People</h2>
-<p>A small group with a wide reach: psychologists, statisticians, and computer scientists working on one set of questions. Click a person for their profile and publications.</p>
+<p>A small group with a wide reach working on one set of questions. Click a person for their profile and publications.</p>
 <section id="lab-director" class="level3">
 <h3 class="anchored" data-anchor-id="lab-director">Lab Director</h3>
 <div class="director">
@@ -272,20 +298,84 @@ window.Quarto = {
 <div class="people-grid">
 <div class="person-card">
 <div class="pc-photo">
-<img src="./people/staff/girard_jeffrey.jpg" alt="Photo of Jeffrey Girard">
+<img src="./people/staff/deng_bin.jpg" alt="Photo of Bin Deng">
 </div>
 <div class="pc-text">
 <div class="pc-name">
-<a href="./people/staff/girard_jeffrey.html">Jeffrey Girard</a>
+<a href="./people/staff/deng_bin.html">Bin Deng</a>
 </div>
 <div class="pc-role">
 Lab Director
 </div>
 <div class="pc-prog">
-Associate Professor of Psychology
+Associate Professor of Biomedical Engineering · UMass Amherst
+</div>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</div>
+</section>
+<section id="undergraduate-students" class="level3">
+<h3 class="anchored" data-anchor-id="undergraduate-students">Undergraduate Students</h3>
+<div class="student">
+<div id="listing-undergrad-students" class="quarto-listing quarto-listing-container-custom">
+<div class="people-grid">
+<div class="person-card">
+<div class="pc-photo">
+<img src="./people/undergrad-students/abdelkebir_ouaad.jpeg" alt="Photo of Ouaad Abdelkebir">
+</div>
+<div class="pc-text">
+<div class="pc-name">
+<a href="./people/undergrad-students/abdelkebir_ouaad.html">Ouaad Abdelkebir</a>
+</div>
+<div class="pc-role">
+Undergrad Student
+</div>
+<div class="pc-prog">
+Biomedical Engineering
 </div>
 <div class="pc-since">
-Since Fall 2020
+Since September 2026
+</div>
+</div>
+</div>
+<div class="person-card">
+<div class="pc-photo">
+<img src="./people/undergrad-students/gelbstein_jessica.jpg" alt="Photo of Jessica Gelbstein">
+</div>
+<div class="pc-text">
+<div class="pc-name">
+<a href="./people/undergrad-students/gelbstein_jessica.html">Jessica Gelbstein</a>
+</div>
+<div class="pc-role">
+Undergrad Student
+</div>
+<div class="pc-prog">
+Biomedical Engineering
+</div>
+<div class="pc-since">
+Since October 2026
+</div>
+</div>
+</div>
+<div class="person-card">
+<div class="pc-photo">
+<img src="./people/undergrad-students/kling_duncan.jpeg" alt="Photo of Duncan Kling">
+</div>
+<div class="pc-text">
+<div class="pc-name">
+<a href="./people/undergrad-students/kling_duncan.html">Duncan Kling</a>
+</div>
+<div class="pc-role">
+Undergrad Student
+</div>
+<div class="pc-prog">
+Electrical Engineering &amp; Physics
+</div>
+<div class="pc-since">
+Since September 2026
 </div>
 </div>
 </div>
@@ -296,135 +386,51 @@ Since Fall 2020
 </section>
 <section id="graduate-students" class="level3">
 <h3 class="anchored" data-anchor-id="graduate-students">Graduate Students</h3>
-<p>Students join the lab through the Clinical Psychological Science (CPS) and Brain, Behavior, and Quantitative Science (BBQ) doctoral programs.</p>
-<div id="listing-students" class="quarto-listing quarto-listing-container-custom">
+<div class="student">
+<div id="listing-grad-students" class="quarto-listing quarto-listing-container-custom">
 <div class="people-grid">
 <div class="person-card">
 <div class="pc-photo">
-<img src="./people/cps/gray_kassandra.jpg" alt="Photo of Kassandra Gray">
+<img src="./people/grad-students/sharma_priya.jpg" alt="Photo of Priya Sharma">
 </div>
 <div class="pc-text">
 <div class="pc-name">
-<a href="./people/cps/gray_kassandra.html">Kassandra Gray</a>
+<a href="./people/grad-students/sharma_priya.html">Priya Sharma</a>
 </div>
 <div class="pc-role">
-PhD Student
+Grad Student
 </div>
 <div class="pc-prog">
-Clinical Psychological Science
+Electrical &amp; Computer Engineering
 </div>
 <div class="pc-since">
-Since Fall 2022
-</div>
-</div>
-</div>
-<div class="person-card">
-<div class="pc-photo">
-<img src="./people/cps/jun_daiil.webp" alt="Photo of Daiil Jun">
-</div>
-<div class="pc-text">
-<div class="pc-name">
-<a href="./people/cps/jun_daiil.html">Daiil Jun</a>
-</div>
-<div class="pc-role">
-PhD Student
-</div>
-<div class="pc-prog">
-Clinical Psychological Science
-</div>
-<div class="pc-since">
-Since Spring 2024
-</div>
-</div>
-</div>
-<div class="person-card">
-<div class="pc-photo">
-<img src="./people/bbq/simmons_aaron.webp" alt="Photo of Aaron Simmons">
-</div>
-<div class="pc-text">
-<div class="pc-name">
-<a href="./people/bbq/simmons_aaron.html">Aaron Simmons</a>
-</div>
-<div class="pc-role">
-PhD Student
-</div>
-<div class="pc-prog">
-Brain, Behavior, and Quantitative Science
-</div>
-<div class="pc-since">
-Since Fall 2023
-</div>
-</div>
-</div>
-<div class="person-card">
-<div class="pc-photo">
-<img src="./people/bbq/wood_rebecca.webp" alt="Photo of Rebecca Wood">
-</div>
-<div class="pc-text">
-<div class="pc-name">
-<a href="./people/bbq/wood_rebecca.html">Rebecca Wood</a>
-</div>
-<div class="pc-role">
-PhD Student
-</div>
-<div class="pc-prog">
-Brain, Behavior, and Quantitative Science
-</div>
-<div class="pc-since">
-Since Spring 2026
-</div>
-</div>
-</div>
-<div class="person-card">
-<div class="pc-photo">
-<img src="./people/cps/yang_yuanyuan.webp" alt="Photo of Yuanyuan Yang">
-</div>
-<div class="pc-text">
-<div class="pc-name">
-<a href="./people/cps/yang_yuanyuan.html">Yuanyuan Yang</a>
-</div>
-<div class="pc-role">
-PhD Student
-</div>
-<div class="pc-prog">
-Clinical Psychological Science
-</div>
-<div class="pc-since">
-Since Fall 2023
-</div>
-</div>
-</div>
-<div class="person-card">
-<div class="pc-photo">
-<img src="./people/bbq/yermol_dasha.png" alt="Photo of Dasha Yermol">
-</div>
-<div class="pc-text">
-<div class="pc-name">
-<a href="./people/bbq/yermol_dasha.html">Dasha Yermol</a>
-</div>
-<div class="pc-role">
-PhD Student
-</div>
-<div class="pc-prog">
-Brain, Behavior, and Quantitative Science
-</div>
-<div class="pc-since">
-Since Fall 2023
+Since November 2026
 </div>
 </div>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
+</div>
 </section>
 <section id="alumni" class="level3">
 <h3 class="anchored" data-anchor-id="alumni">Alumni</h3>
 <p>
-31 people have been part of the lab since 2020, from honors students to a postdoctoral fellow.
+1 people have been part of the lab since 2026.
 </p>
 <p>
 <a class="alumni-link" href="people/alumni.html">See all alumni →</a>
 </p>
+<style>
+/* Lab Director card spans the full width of the page */
+.director .people-grid {
+  grid-template-columns: 1fr !important;
+}
+.director .person-card {
+  max-width: none !important;
+  width: 100%;
+}
+</style>
 
 
 
@@ -432,6 +438,7 @@ Since Fall 2023
 </section>
 
 </main> <!-- /main -->
+<!--
 <script>
 // Replace the navbar logo image with the svg itself so its arcs can animate on hover (see theme.scss).
 (async () => {
@@ -445,6 +452,7 @@ Since Fall 2023
   } catch (e) { /* keep the image */ }
 })();
 </script>
+-->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -518,7 +526,7 @@ Since Fall 2023
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/affcom\.ku\.edu");
+        var filterRegex = new RegExp("https:\/\/transmit\.uma\.edu");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -849,10 +857,10 @@ Since Fall 2023
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Jeffrey Girard</p>
+<p><img src="./images/umass.jpg" alt="University of Massachusetts Amherst" class="footer-logo"></p>
 </div>   
     <div class="nav-footer-center">
-<p>Affective Communication &amp; Computing Lab<br>Fraser Hall 455, University of Kansas, Lawrence, KS</p>
+<p>TRANSMIT Lab<br>Life Sciences Laboratories<br>University of Massachusetts Amherst<br>© 2026 Bin Deng</p>
 </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
@@ -863,7 +871,7 @@ Since Fall 2023
     </a>
   </li>  
     <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/jmgirard/affcomlab">
+    <a class="nav-link" href="https://github.com/TRANSMIT-Lab-Deng">
       <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
     </a>

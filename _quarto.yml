@@ -11,11 +11,12 @@ execute:
     freeze: auto
 
 website:
-  title: "AffCom Lab"
-  favicon: img/favicon.svg
+  title: "TRANSMIT Lab"
+  favicon: images/transmitlabwhite.png
   navbar:
-    logo: img/logo.svg
-    logo-alt: "AffCom Lab ring mark"
+    pinned: true
+    logo: images/transmitlabwhite.png
+    logo-alt: "TRANSMIT Lab"
     background: "#faf7f2"
     foreground: "#1c1a17"
     right:
@@ -34,24 +35,24 @@ website:
       - href: contact.qmd
         text: Contact
   page-footer:
-    left: "&copy; 2026 Jeffrey Girard"
-    center: "Affective Communication & Computing Lab<br>Fraser Hall 455, University of Kansas, Lawrence, KS"
+    left: '<img src="/images/umass.jpg" alt="University of Massachusetts Amherst" class="footer-logo">'
+    center: "TRANSMIT Lab<br>Life Sciences Laboratories<br>University of Massachusetts Amherst<br>&copy; 2026 Bin Deng"
     right:
       - icon: envelope
         href: contact.html
         aria-label: Contact
       - icon: github
         aria-label: GitHub
-        href: https://github.com/jmgirard/affcomlab
+        href: https://github.com/TRANSMIT-Lab-Deng
   google-analytics: "G-K5TXS64QLN"
-  site-url: https://affcom.ku.edu
-  description: "The Affective Communication & Computing Lab at the University of Kansas develops, validates, and applies computational methods to study emotion, interpersonal communication, and mental health."
+  site-url: https://transmit.uma.edu
+  description: "The TRANSMIT Lab develops quantitative, multimodal imaging and sensing technologies for noninvasive diagnosis and treatment monitoring."
   image: img/share.png
   open-graph: true
   twitter-card:
-    creator: "@jeffreymgirard"
+    creator: "@bindeng"
     card-style: summary_large_image
-  repo-url: https://github.com/jmgirard/affcomlab
+  repo-url: https://github.com/TRANSMIT-Lab-Deng
 
 format:
   html:

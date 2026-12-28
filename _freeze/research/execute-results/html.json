@@ -1,0 +1,15 @@
+{
+  "hash": "17299877598221d9ddfe04574089ed5b",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ndescription: \"Research areas and funded projects of the TRANSMIT Lab: communicative behavior, mental health, social interaction, research methodology, and computational tools.\"\npagetitle: \"Research\"\ntoc: false\nlisting:\n  - id: current\n    contents: \"research/current/*.qmd\"\n    template: research/_card.ejs\n    sort: sortby\n  - id: past\n    contents:\n      - research/past/*.qmd\n    template: research/_card.ejs\n    sort: sortby\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"index.html\">Home</a></li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">Research</li>\n  </ol>\n</nav>\n```\n\n## Research\n\nA small group with a wide reach working on one set of questions. Click a person for their profile and publications.\n\n### Lab Director\n\n::: {.director}\n:::{#director}\n:::\n:::\n\n### Undergraduate Students\n\nStudents join the lab through...\n\n::: {.student}\n:::{#students}\n:::\n:::\n\n\n\n### Alumni\n\n<p>1 people have been part of the lab since 2026.</p>\n<p><a class=\"alumni-link\" href=\"people/alumni.html\">See all alumni &rarr;</a></p>\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

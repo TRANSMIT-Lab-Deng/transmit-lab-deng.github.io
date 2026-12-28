@@ -1,0 +1,15 @@
+{
+  "hash": "f4710d2e3a19f6eeab8304cfbfd72de9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: MR Elastography\nsortby: MR Elastography\nsubtitle: Bioimaging\nfamily: MR Elastography\nimage: project.jpg\nended: Current\ntoc: false\nblurb: Brief Subtitle\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"../../index.html\">Home</a></li>\n    <li class=\"breadcrumb-item\"><a href=\"../../research.html\">Research</a></li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">{{< meta title >}}</li>\n  </ol>\n</nav>\n```\n\n<style>#title-block-header { display: none; }</style>\n\n<header class=\"profile-head\"><img src=\"project.jpg\" alt=\"Photo of MR Elastography\"><div class=\"profile-id\"><h1>MR Elastography</h1><p class=\"role\">Bioimaging</p><p class=\"blurb\">Brief Subtitle</p><div class=\"plinks\"></div></div></header>\n\n\nContent...\n\n## Related Publications\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

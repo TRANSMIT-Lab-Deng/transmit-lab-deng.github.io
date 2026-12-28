@@ -1,0 +1,15 @@
+{
+  "hash": "966bfa89af9dd0bf76795e82e5e8ac23",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: Duncan Kling\nsortby: Kling, Duncan\nsubtitle: Undergrad Student\nprogram: Electrical Engineering & Physics\nfamily: Kling\nimage: jun_daiil.webp\nstarted: Fall 2026\nended: Current\ntoc: false\nresources:\n- jun_cv.pdf\nlinks:\n- icon: file-earmark-text\n  text: vitae\n  href: jun_cv.pdf\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"../../index.html\">Home</a></li>\n    <li class=\"breadcrumb-item\"><a href=\"../../people.html\">People</a></li>\n    <li class=\"breadcrumb-item active\">Graduate Students</li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">{{< meta title >}}</li>\n  </ol>\n</nav>\n```\n\n<style>#title-block-header { display: none; }</style>\n\n<header class=\"profile-head\"><img src=\"jun_daiil.webp\" alt=\"Photo of Duncan Kling\"><div class=\"profile-id\"><h1>Duncan Kling</h1><p class=\"role\">Undergrad Student · Electrical Engineering &amp; Physics<span class=\"when\"> · since Fall 2026</span></p><div class=\"plinks\"><a class=\"plink\" href=\"jun_cv.pdf\"><i class=\"bi bi-file-earmark-text\"></i>vitae</a></div></div></header>\n\n\n## Biography\nDaiil Jun's research interests include the heterogeneity of psychopathology, particularly the intersection between addictive behaviors and serious mental illness. He is especially interested in understanding transdiagnostic mechanisms of reward dysfunction that connect maladaptive eating, substance use, and serious mental illness. He is also an enthusiastic learner of advanced statistical methods and computational approaches.\n\nHe completed his Bachelor of Arts degree at Handong Global University in May 2020 and is currently a doctoral student in the Clinical Psychological Science program in the Department of Psychology at the University of Kansas. He serves as a graduate research assistant (GRA) for the Kansas Data Science Consortium. He is also a member of the Affective Communication and Computing Lab under Dr. Girard's mentorship and works jointly with the Health Behavior and Technology Lab under Dr. Fazzino's mentorship.\n\n## Education\n\n::: {.timeline}\n- [University of Kansas]{.fw-bold} | Lawrence, KS, USA<br />\n  PhD Student in Psychology (Clinical) | Current<br />\n  MS in Psychology (Clinical) | 2023\n\n- [Handong Global University]{.fw-bold} | Pohang, South Korea<br />\n  BA in Counseling Psychology | 2020\n:::\n\n\n\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

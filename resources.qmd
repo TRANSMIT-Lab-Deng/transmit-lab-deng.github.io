@@ -1,5 +1,5 @@
 ---
-description: "Datasets, open courses, statistical and research software, Quarto extensions, and Docker images from the AffCom Lab."
+description: "Datasets and codes from the TRANSMIT Lab."
 pagetitle: "Resources"
 toc: false
 ---
@@ -18,271 +18,24 @@ toc: false
 ::: {.res-grid}
 
 ::: {.res-card}
-### [Seamless Interaction](https://ai.meta.com/research/seamless-interaction/)
+### [DigiBreast](https://mcx.space/wiki/index.cgi?DigiBreast)
 
-Over 4,000 hours of face-to-face interaction footage from more than 4,000 participants in diverse contexts, built for social AI research.
+A realistic digital breast phantom with 3D tissue compositions from dual-energy mammography, built for multi-physics simulation and testing image reconstruction algorithms.
 
-[Paper](https://arxiv.org/abs/2506.22554) [Open access](https://github.com/facebookresearch/seamless_interaction)
-:::
-
-::: {.res-card}
-### [FriendBench](https://huggingface.co/datasets/fluid-concepts/friend-bench)
-
-A benchmark for inferring whether two people are friends or strangers from 20-second clips of dyadic conversation: 96 balanced dyads with human ratings and predictions from 26 multimodal models.
-
-[Paper](https://arxiv.org/abs/2607.29602) [Open access](https://huggingface.co/datasets/fluid-concepts/friend-bench)
-:::
-
-::: {.res-card}
-### [DynAMoS](https://dynamos.mgb.org)
-
-Dynamic affective movie clips (22 clips) with metadata and ratings of their emotional content from 83 participants, built for subjectivity analysis.
-
-[Paper](https://doi.org/10.1109/ACII59096.2023.10388135) [Request access](https://dynamos.mgb.org)
-:::
-
-::: {.res-card}
-### [GFT](http://osf.io/7wcyz)
-
-Group Formation Task database: 2D video of spontaneous behavior during unscripted social interactions, with frame-level FACS annotations (96 participants).
-
-[Paper](https://doi.org/10.1109/fg.2017.144) [Request access](http://osf.io/7wcyz)
-:::
-
-::: {.res-card}
-### [MMSE / BP4D+](http://bit.ly/2yg39Cn)
-
-Multimodal Spontaneous Emotion database: an extension of BP4D with thermal and physiological data and frame-level FACS annotations (140 participants).
-
-[Paper](https://doi.org/10.1109/cvpr.2016.374) [Request access](http://bit.ly/2yg39Cn)
-:::
-
-::: {.res-card}
-### [BP4D](http://bit.ly/2yg39Cn)
-
-Binghamton-Pittsburgh 4D Spontaneous Emotion database: 3D video of spontaneous behavior during emotion elicitation, with frame-level FACS annotations (41 participants).
-
-[Paper](https://doi.org/10.1016/j.imavis.2014.06.002) [Request access](http://bit.ly/2yg39Cn)
 :::
 
 :::
 
-## Open Courses
+## Codes
 
 ::: {.res-grid}
 
 ::: {.res-card}
-### [Statistical Methods in R](https://stats.jmgirard.com)
+### [iDoT](https://github.com/TRANSMIT-Lab-Deng/iDOT)
 
-A graduate course in applied statistics, with 12 of 15 chapters complete.
-:::
+A reference implementation and trained model accompanying our paper on reconstructing 3D optical absorption maps from diffuse optical tomography (DOT) sensor measurements with a modulated implicit neural representation (INR). 
 
-:::
-
-## Statistics Software
-
-::: {.res-grid}
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [ackwards](https://github.com/jmgirard/ackwards)
-
-R package for hierarchical structure (bass-ackwards) analysis.
-:::
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [circumplex](https://circumplex.jmgirard.com/)
-
-R package for analyzing and visualizing circular data.
-:::
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [easystats](https://easystats.github.io/easystats/)
-
-Ecosystem of R packages for statistical modeling, visualization, and reporting.
-:::
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [intraclass](https://github.com/jmgirard/intraclass)
-
-R package for calculating intraclass correlations (ICCs).
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [bsync](https://github.com/jmgirard/bsync)
-
-R package for conducting behavioral synchrony analyses.
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [nestedtune](https://github.com/tidymodels/nestedtune)
-
-R package for nested cross-validation in tidymodels.
 :::
 
 :::
 
-## Research Software
-
-::: {.res-grid}
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [tidymedia](https://github.com/jmgirard/tidymedia)
-
-R package for working with audio, video, and image files.
-:::
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [rlmstudio](https://github.com/jmgirard/rlmstudio)
-
-R package for accessing and controlling local AI models using LM Studio.
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [openac](https://github.com/jmgirard/openac)
-
-R package for automating common affective computing tasks.
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [facs](https://github.com/jmgirard/facs)
-
-R package for working with Facial Action Coding System (FACS) data.
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [hitop](https://github.com/jmgirard/hitop)
-
-R package for working with Hierarchical Taxonomy of Psychopathology (HiTOP) data.
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [zotero-plugin-index](https://jmgirard.github.io/zotero-plugin-index)
-
-Community index of Zotero 7+ plugins with tracked version compatibility.
-:::
-
-::: {.res-card}
-[Archived]{.res-tag .archived}
-
-### [CARMA](https://carma.jmgirard.com)
-
-Software for collecting continuous media annotations.
-:::
-
-::: {.res-card}
-[Archived]{.res-tag .archived}
-
-### [DARMA](https://darma.jmgirard.com)
-
-Software for collecting continuous two-dimensional media annotations.
-:::
-
-:::
-
-## Quarto Extensions
-
-::: {.res-grid}
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [lordicon](https://github.com/jmgirard/lordicon)
-
-Embed animated [Lordicon](https://www.lordicon.com/icons) icons in HTML.
-:::
-
-::: {.res-card}
-[Stable]{.res-tag .stable}
-
-### [embedpdf](https://github.com/jmgirard/embedpdf)
-
-Embed PDF files in HTML.
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [quarto-index](https://github.com/jmgirard/quarto-index)
-
-Create indexes in Quarto books.
-:::
-
-::: {.res-card}
-[Experimental]{.res-tag .experimental}
-
-### [wrapped](https://github.com/jmgirard/wrapped)
-
-Wrap text around figures and tables in HTML, PDF, and Word.
-:::
-
-::: {.res-card}
-[Archived]{.res-tag .archived}
-
-### [honeypot](https://github.com/jmgirard/honeypot)
-
-Detect LLM cheating on HTML assignments.
-:::
-
-::: {.res-card}
-[Archived]{.res-tag .archived}
-
-### [details](https://github.com/jmgirard/details)
-
-Embed interactive details blocks in HTML documents.
-:::
-
-:::
-
-## Docker Images
-
-::: {.res-grid}
-
-::: {.res-card}
-### [rstudio2u](https://github.com/jmgirard/rstudio2u)
-
-Multi-architecture (amd64/arm64) image combining RStudio and r2u.
-:::
-
-::: {.res-card}
-### [r2u-ssh](https://github.com/jmgirard/r2u-ssh)
-
-Multi-architecture (amd64/arm64) image for accessing r2u from Positron over SSH.
-:::
-
-::: {.res-card}
-### [rocker-bayes](https://github.com/jmgirard/rocker-bayes)
-
-Multi-architecture (amd64/arm64) image for Bayesian analysis in R.
-:::
-
-::: {.res-card}
-### [audio-whisper](https://github.com/jmgirard/audio-whisper)
-
-WSL (amd64) image for AI transcription from R with CUDA support.
-:::
-
-:::

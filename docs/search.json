@@ -63,13 +63,6 @@
     "text": "Visit Us\nThe TRANSMIT Lab is located in Life Sciences Laboratories at the University of Massachusetts Amherst.\n\nStreet Address: 240 Thatcher Rd, Amherst, MA 01003\nVisitor Parking: 213-237 Thatcher Rd, Amherst, MA 01003"
   },
   {
-    "objectID": "mvac/index.html",
-    "href": "mvac/index.html",
-    "title": "MVAC Redirect",
-    "section": "",
-    "text": "Please follow this link."
-  },
-  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "TRANSMIT Lab",
@@ -109,7 +102,7 @@
     "href": "opportunities.html#join-the-lab",
     "title": "TRANSMIT Lab",
     "section": "Join the Lab",
-    "text": "Join the Lab\nThe TRANSMIT Lab is growing! We currently have multiple research openings for postdoctoral fellows, graduate students, and undergraduate researchers. We welcome motivated and curious individuals from diverse academic backgrounds who share our passion for biomedical imaging, wearable sensing, computational modeling, and artificial intelligence. With access to state-of-the-art research facilities at UMass Amherst’s Institute for Applied Life Sciences (IALS) and clinical collaborations with UMass Chan Medical School and Mass General Brigham, our lab offers opportunities to pursue interdisciplinary research that bridges engineering innovation and real-world health applications.\nExplore our current openings below and consider becoming one of our next TRANSMITters!\n\nPostdocsPhDsUndergrads\n\n\n\n\nOne position available immediately.\n\n\nThe TRANSMIT Lab is seeking a highly motivated and independent postdoctoral researcher to contribute to our NIH R01-funded project, DeepTOBIDx, which aims to develop and clinically translate next-generation multimodal optical breast imaging technologies. The successful candidate will take a leading role in optical instrumentation development, system integration, experimental validation, and clinical translation.\nRequired Qualifications\n\nPhD in Biomedical Engineering, Electrical Engineering, Optical Engineering, Physics, or a related discipline.\nStrong hands-on experience in optical instrumentation, system development, and hardware integration.\nProficiency in MATLAB, Python, or other programming languages for data acquisition and analysis.\nStrong scientific writing skills for manuscript preparation and grant proposal development.\nAbility to conduct independent research, collaborate across disciplines, and mentor junior researchers.\n\nPreferred Qualifications\n\nExperience in near-infrared spectroscopy, diffuse optical tomography, or biomedical optical imaging.\nFamiliarity with optoelectronics, RF electronics, circuit design, or PCB prototyping.\nExperience in computational modeling, or optical image reconstruction.\n\nInterested candidates should email their CV and a brief statement of research interests to Dr. Deng. Applications will be reviewed on a rolling basis until the position is filled.\n\n\nApply Now\n\n\n\n\n\n\nThree open positions for Fall 2027 admission. Application Deadline: January 15, 2027\n\n\nThe TRANSMIT Lab is seeking motivated PhD candidates to pursue doctoral research in one of the following research tracks:\n\n1. Biomedical Optical Imaging and Instrumentation\n\nBackground: Biomedical Engineering, Electrical and Computer Engineering, Optical Engineering, or related disciplines.\nResearch focus: Development of multimodal optical imaging systems, near-infrared spectroscopy, optical blood flow imaging, and wearable sensing technologies.\nDesirable skills: Optical instrumentation, electronic circuit design, PCB prototyping, embedded systems, and hardware control.\n\n\n\n2. Magnetic Resonance Imaging and Elastography\n\nBackground: Physics, Biomedical Engineering, Electrical Engineering, Mechanical Engineering, or related disciplines.\nResearch focus: Development of quantitative MRI and magnetic resonance elastography (MRE) technologies for tissue characterization, cancer imaging, and neuroimaging.\nDesirable skills: Imaging physics, MR pulse sequence development, signal processing, wave mechanics, and numerical modeling.\n\n\n\n3. Computational Imaging and Artificial Intelligence\n\nBackground: Computer Engineering, Computer Science, Data Science, Biomedical Engineering, or related disciplines.\nResearch focus: Physics-based and AI-driven medical image reconstruction, inverse problems, multimodal image analysis, and quantitative imaging biomarker development.\nDesirable skills: Python, MATLAB, deep learning frameworks (e.g., PyTorch), numerical optimization, and scientific computing.\n\nGeneral Qualifications\n\nBachelor’s or master’s degree in a relevant engineering or scientific discipline.\nFulfillment of the UMass Amherst Biomedical Engineering PhD admission requirements.\nStrong analytical, problem-solving, and communication skills.\nIntellectual curiosity, initiative, and a commitment to rigorous and reproducible research.\n\nHow to Apply\nProspective candidates are encouraged to contact Dr. Bin Deng with the following materials before submitting a formal application:\n\nCV or résumé\nAcademic transcripts (unofficial copies are acceptable for initial consideration)\nA brief statement of research interests indicating the preferred research track\n\nFor formal application procedures, deadlines, and eligibility requirements, please visit the UMass Amherst Biomedical Engineering PhD Admissions page.\n\n\n\nLearn More about BME at UMass AmherstApply Now\n\n\n\n\n\n\nLearn research by doing it, earn credit, and build toward a thesis.\n\n\nThe TRANSMIT Lab welcomes undergraduate students from Biomedical Engineering, Electrical and Computer Engineering, Computer Science, Physics, and related disciplines. Students gain hands-on research experience through biomedical instrumentation development, experimental measurements, computational modeling, data analysis, and software development. Undergraduate researchers participate in lab meetings, work alongside graduate students and postdoctoral researchers, and may earn independent study credits.\nStudents who demonstrate sustained commitment and meaningful scientific contributions may have opportunities to co-author conference presentations and peer-reviewed publications. Honors students may also pursue an independent research project or complete an honors thesis under Dr. Deng’s supervision.\nInterested students should email Dr. Deng with a résumé and a brief description of their research interests and relevant skills. Prior research experience is not required; curiosity, initiative, reliability, and a willingness to learn are highly valued.\n\n\nFind Your Research Match"
+    "text": "Join the Lab\nThe TRANSMIT Lab is growing! We currently have multiple research openings for postdoctoral fellows, graduate students, and undergraduate researchers. We welcome motivated and curious individuals from diverse academic backgrounds who share our passion for biomedical imaging, wearable sensing, computational modeling, and artificial intelligence. With access to state-of-the-art research facilities at UMass Amherst’s Institute for Applied Life Sciences (IALS) and clinical collaborations with UMass Chan Medical School and Mass General Brigham, our lab offers opportunities to pursue interdisciplinary research that bridges engineering innovation and real-world health applications.\nExplore our current openings below and consider becoming one of our next TRANSMITters!\n\nPostdocsPhDsUndergrads\n\n\n\n\nOne position available immediately.\n\n\nThe TRANSMIT Lab is seeking a highly motivated and independent postdoctoral researcher to contribute to our NIH R01-funded project, DeepTOBIDx, which aims to develop and clinically translate next-generation multimodal optical breast imaging technologies. The successful candidate will take a leading role in optical instrumentation development, system integration, experimental validation, and clinical translation.\nRequired Qualifications\n\nPhD in Biomedical Engineering, Electrical Engineering, Optical Engineering, Physics, or a related discipline.\nStrong hands-on experience in optical instrumentation, system development, and hardware integration.\nProficiency in MATLAB, Python, or other programming languages for data acquisition and analysis.\nStrong scientific writing skills for manuscript preparation and grant proposal development.\nAbility to conduct independent research, collaborate across disciplines, and mentor junior researchers.\n\nPreferred Qualifications\n\nExperience in near-infrared spectroscopy, diffuse optical tomography, or biomedical optical imaging.\nFamiliarity with optoelectronics, RF electronics, circuit design, or PCB prototyping.\nExperience in computational modeling, or optical image reconstruction.\n\nInterested candidates should email their CV and a brief statement of research interests to Dr. Deng. Applications will be reviewed on a rolling basis until the position is filled.\n\n\nApply Now\n\n\n\n\n\n\nThree open positions for Fall 2027 admission. Application Deadline: January 15, 2027\n\n\nThe TRANSMIT Lab is seeking motivated PhD candidates to pursue doctoral research in one of the following research tracks:\n\n1. Biomedical Optical Imaging and Instrumentation\n\nBackground: Biomedical Engineering, Electrical and Computer Engineering, Optical Engineering, or related disciplines.\nResearch focus: Development of multimodal optical imaging systems, near-infrared spectroscopy, optical blood flow imaging, and wearable sensing technologies.\nDesirable skills: Optical instrumentation, electronic circuit design, PCB prototyping, embedded systems, and hardware control.\n\n\n\n2. Magnetic Resonance Imaging and Elastography\n\nBackground: Physics, Biomedical Engineering, Electrical Engineering, Mechanical Engineering, or related disciplines.\nResearch focus: Development of quantitative MRI and magnetic resonance elastography (MRE) technologies for tissue characterization, cancer imaging, and neuroimaging.\nDesirable skills: Imaging physics, MR pulse sequence development, signal processing, wave mechanics, and numerical modeling.\n\n\n\n3. Computational Imaging and Artificial Intelligence\n\nBackground: Computer Engineering, Computer Science, Data Science, Biomedical Engineering, or related disciplines.\nResearch focus: Physics-based and AI-driven medical image reconstruction, inverse problems, multimodal image analysis, and quantitative imaging biomarker development.\nDesirable skills: Python, MATLAB, deep learning frameworks (e.g., PyTorch), numerical optimization, and scientific computing.\n\nGeneral Qualifications\n\nBachelor’s or master’s degree in a relevant engineering or scientific discipline.\nFulfillment of the UMass Amherst Biomedical Engineering PhD admission requirements.\nStrong analytical, problem-solving, and communication skills.\nIntellectual curiosity, initiative, and a commitment to rigorous and reproducible research.\n\nHow to Apply\nProspective candidates are encouraged to contact Dr. Deng with the following materials before submitting a formal application:\n\nCV or résumé\nAcademic transcripts (unofficial copies are acceptable for initial consideration)\nA brief statement of research interests indicating the preferred research track\n\nFor formal application procedures, deadlines, and eligibility requirements, please visit the UMass Amherst Biomedical Engineering PhD Admissions page.\n\n\n\nLearn More about BME at UMass AmherstApply Now\n\n\n\n\n\n\nLearn research by doing it, earn credit, and build toward a thesis.\n\n\nThe TRANSMIT Lab welcomes undergraduate students from Biomedical Engineering, Electrical and Computer Engineering, Computer Science, Physics, and related disciplines. Students gain hands-on research experience through biomedical instrumentation development, experimental measurements, computational modeling, data analysis, and software development. Undergraduate researchers participate in lab meetings, work alongside graduate students and postdoctoral researchers, and may earn independent study credits.\nStudents who demonstrate sustained commitment and meaningful scientific contributions may have opportunities to co-author conference presentations and peer-reviewed publications. Honors students may also pursue an independent research project or complete an honors thesis under Dr. Deng’s supervision.\nInterested students should email Dr. Deng with a résumé and a brief description of their research interests and relevant skills. Prior research experience is not required; curiosity, initiative, reliability, and a willingness to learn are highly valued.\n\n\nFind Your Research Match"
   },
   {
     "objectID": "people/PI/deng_bin.html",
@@ -138,62 +131,6 @@
     "title": "TRANSMIT Lab",
     "section": "Research",
     "text": "Research\nOur research integrates optical imaging, magnetic resonance elastography, computational modeling, and advanced image analysis to characterize vascular, metabolic, and biomechanical tissue properties. Click a research theme to learn more.\n\n\n\n\n\n\n\n\n\nMR Elastography\n\n\nBioimaging\n\n\n\n\n\n\n\n\n\nNear-Infrared Optical Imaging\n\n\nOptical\n\n\n\n\n\n\n\n\n\nQuantitative Modeling\n\n\nStatistics\n\n\n\n\n\n\n\n\n\nWearable Devices\n\n\nMedical Device\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "research/current/SCOPE.html",
-    "href": "research/current/SCOPE.html",
-    "title": "SCOPE",
-    "section": "",
-    "text": "Home\n    Research\n    Current\n    SCOPE"
-  },
-  {
-    "objectID": "research/current/SCOPE.html#about",
-    "href": "research/current/SCOPE.html#about",
-    "title": "SCOPE",
-    "section": "About",
-    "text": "About"
-  },
-  {
-    "objectID": "research/current/DeepTOBIDxA1.html",
-    "href": "research/current/DeepTOBIDxA1.html",
-    "title": "DeepTOBIDxA1",
-    "section": "",
-    "text": "Home\n    Research\n    Current\n    DeepTOBIDxA1"
-  },
-  {
-    "objectID": "research/current/DeepTOBIDxA1.html#about",
-    "href": "research/current/DeepTOBIDxA1.html#about",
-    "title": "DeepTOBIDxA1",
-    "section": "About",
-    "text": "About"
-  },
-  {
-    "objectID": "research/current/SCOPE copy.html",
-    "href": "research/current/SCOPE copy.html",
-    "title": "SCOPE",
-    "section": "",
-    "text": "Home\n    Research\n    Current\n    SCOPE"
-  },
-  {
-    "objectID": "research/current/SCOPE copy.html#about",
-    "href": "research/current/SCOPE copy.html#about",
-    "title": "SCOPE",
-    "section": "About",
-    "text": "About"
-  },
-  {
-    "objectID": "research/current/miniMIRS.html",
-    "href": "research/current/miniMIRS.html",
-    "title": "miniNIRS",
-    "section": "",
-    "text": "Home\n    Research\n    Current\n    miniNIRS"
-  },
-  {
-    "objectID": "research/current/miniMIRS.html#about",
-    "href": "research/current/miniMIRS.html#about",
-    "title": "miniNIRS",
-    "section": "About",
-    "text": "About"
   },
   {
     "objectID": "people/PI/deng_bin.html#academic-positions",
@@ -287,53 +224,11 @@
     "text": "Education\n\n\nUniversity of Massachusetts Amherst | Amherst, MA, USA B.S. in Biomedical Engineering | Class of 2028"
   },
   {
-    "objectID": "research/current/nearinfraredopticalimaging.html",
-    "href": "research/current/nearinfraredopticalimaging.html",
-    "title": "Near-Infrared Optical Imaging",
-    "section": "",
-    "text": "Home\n    Research\n    Current\n    Near-Infrared Optical Imaging"
-  },
-  {
-    "objectID": "research/current/nearinfraredopticalimaging.html#about",
-    "href": "research/current/nearinfraredopticalimaging.html#about",
-    "title": "Near-Infrared Optical Imaging",
-    "section": "About",
-    "text": "About"
-  },
-  {
     "objectID": "research/researchthemes/nearinfraredopticalimaging.html",
     "href": "research/researchthemes/nearinfraredopticalimaging.html",
     "title": "Near-Infrared Optical Imaging",
     "section": "",
     "text": "Home\n    Research\n    Near-Infrared Optical Imaging\nContent…"
-  },
-  {
-    "objectID": "research/researchthemes/DeepTOBIDxA1.html",
-    "href": "research/researchthemes/DeepTOBIDxA1.html",
-    "title": "DeepTOBIDxA1",
-    "section": "",
-    "text": "Home\n    Research\n    Current\n    DeepTOBIDxA1"
-  },
-  {
-    "objectID": "research/researchthemes/DeepTOBIDxA1.html#about",
-    "href": "research/researchthemes/DeepTOBIDxA1.html#about",
-    "title": "DeepTOBIDxA1",
-    "section": "About",
-    "text": "About"
-  },
-  {
-    "objectID": "research/researchthemes/miniMIRS.html",
-    "href": "research/researchthemes/miniMIRS.html",
-    "title": "miniNIRS",
-    "section": "",
-    "text": "Home\n    Research\n    Current\n    miniNIRS"
-  },
-  {
-    "objectID": "research/researchthemes/miniMIRS.html#about",
-    "href": "research/researchthemes/miniMIRS.html#about",
-    "title": "miniNIRS",
-    "section": "About",
-    "text": "About"
   },
   {
     "objectID": "research/researchthemes/nearinfraredopticalimaging.html#related-publications",
@@ -392,34 +287,6 @@
     "text": "Codes\n\n\niDoT\nA reference implementation and trained model accompanying our paper on reconstructing 3D optical absorption maps from diffuse optical tomography (DOT) sensor measurements with a modulated implicit neural representation (INR)."
   },
   {
-    "objectID": "posts/20260801pistarts/index.html",
-    "href": "posts/20260801pistarts/index.html",
-    "title": "Dr. Bin Deng Joins UMass Amherst",
-    "section": "",
-    "text": "In Fall 2026, Dr. Bin Deng will be joining the Department of Biomedical Engineering at the University of Massachusetts Amherst as an Associate Professor. Before coming to Amherst, Dr. Deng worked at the Athinoula A. Martinos Center for Biomedical Imaging at Massachusetts General Hospital (MGH) and Harvard Medical School, where her research focused on developing diffuse optical imaging and spectroscopy, magnetic resonance elastography, and mutiparametric imaging to monitor treatment response in breast and brain tumors.\nAt UMass Amherst, Dr. Deng is establishing the TRANSMIT Lab to continue and expand her research in translational biomedical imaging and sensing. Her lab brings together expertise in optical engineering, magnetic resonance imaging, wearable sensing, biomedical instrumentation, computational modeling, and artificial intelligence to develop new ways of measuring tissue physiology, function, and biomechanics. Through connections with the Institute for Applied Life Sciences (IALS) at UMass Amherst, her appointment as Adjunct Associate Professor of Radiology at UMass Chan Medical School, and her continued affiliation with MGH, Dr. Deng aims to foster cross-institutional collaborations that bridge engineering innovation, biomedical discovery, and clinical translation, with the broader goal of improving patient care and making health monitoring more accessible to the general public."
-  },
-  {
-    "objectID": "posts/20260901hiring/index.html",
-    "href": "posts/20260901hiring/index.html",
-    "title": "Now Hiring",
-    "section": "",
-    "text": "The TRANSMIT Lab at the University of Massachusetts Amherst is seeking motivated and curious researchers to join our interdisciplinary team. Multiple positions are available for postdoctoral fellows and PhD students interested in biomedical imaging, optical sensing, magnetic resonance imaging, computational modeling, and artificial intelligence. Through our connections with the Institute for Applied Life Sciences (IALS) at UMass Amherst and clinical collaborations with UMass Chan Medical School and Mass General Brigham in Boston, lab members have unique opportunities to engage in research spanning fundamental technology development to clinical translation.\nWe welcome applicants from diverse academic backgrounds who are passionate about developing innovative imaging and sensing technologies to address unmet clinical needs. Prospective candidates are encouraged to explore our research areas and contact us to discuss available opportunities."
-  },
-  {
-    "objectID": "posts/20261101newlabmembers/index.html",
-    "href": "posts/20261101newlabmembers/index.html",
-    "title": "New Lab Members",
-    "section": "",
-    "text": "Description…"
-  },
-  {
-    "objectID": "posts/20261201miguelleaves/index.html",
-    "href": "posts/20261201miguelleaves/index.html",
-    "title": "Miguel Mireles Leaves for Industry",
-    "section": "",
-    "text": "Description…"
-  },
-  {
     "objectID": "posts/20261204_MMLeaves/index.html",
     "href": "posts/20261204_MMLeaves/index.html",
     "title": "Farewell and Best Wishes, Miguel!",
@@ -446,27 +313,6 @@
     "title": "Dr. Bin Deng Joins UMass Amherst",
     "section": "",
     "text": "In Fall 2026, Dr. Bin Deng will be joining the Department of Biomedical Engineering at the University of Massachusetts Amherst as an Associate Professor. Before coming to Amherst, Dr. Deng worked at the Athinoula A. Martinos Center for Biomedical Imaging at Massachusetts General Hospital (MGH) and Harvard Medical School, where her research focused on developing diffuse optical imaging and spectroscopy, magnetic resonance elastography, and mutiparametric imaging to monitor treatment response in breast and brain tumors.\nAt UMass Amherst, Dr. Deng is establishing the TRANSMIT Lab to continue and expand her research in translational biomedical imaging and sensing. Her lab brings together expertise in optical engineering, magnetic resonance imaging, wearable sensing, biomedical instrumentation, computational modeling, and artificial intelligence to develop new ways of measuring tissue physiology, function, and biomechanics. Through connections with the Institute for Applied Life Sciences (IALS) at UMass Amherst, her appointment as Adjunct Associate Professor of Radiology at UMass Chan Medical School, and her continued affiliation with MGH, Dr. Deng aims to foster cross-institutional collaborations that bridge engineering innovation, biomedical discovery, and clinical translation, with the broader goal of improving patient care and making health monitoring more accessible to the general public."
-  },
-  {
-    "objectID": "posts/20261228_PhotonicsWest2027/index.html",
-    "href": "posts/20261228_PhotonicsWest2027/index.html",
-    "title": "See You at SPIE Photonics West 2027!",
-    "section": "",
-    "text": "We are kicking off the new year at SPIE Photonics West 2027, taking place January 30–February 4 at the Moscone Center in San Francisco. Dr. Deng will give two talks highlighting recent research at the TRANSMIT Lab, chair a session on AI-enhanced multimodal imaging, and co-author a presentation by our colleagues at MGH.\nIf you are attending Photonics West this year, come check out our presentations!"
-  },
-  {
-    "objectID": "posts/20261228_PhotonicsWest2027/index.html#saturday-january-30-2027",
-    "href": "posts/20261228_PhotonicsWest2027/index.html#saturday-january-30-2027",
-    "title": "See You at SPIE Photonics West 2027!",
-    "section": "Saturday, January 30, 2027",
-    "text": "Saturday, January 30, 2027\nHigh channel count long wavelength interferometric diffuse correlation spectroscopy\n\nPresenter: Rachel Tan\nPaper: 14416-4\nConference: Dynamics and Fluctuations in Biomedical Photonics XXIV\nSession 1: Speckle and Diffuse Optical Methods for Hemodynamic Monitoring\nTime: 9:50–10:10 AM PST\nLocation: Room 212 (Moscone South, Level 2)\n\nSession Chair: AI Enhanced Multimodal Imaging\n\nChair: Dr. Bin Deng\nConference 14407: Multimodal Biomedical Imaging XXII\nSession 4: AI Enhanced Multimodal Imaging\nTime: 4:10–5:50 PM PST\nLocation: Room 202 (Moscone South, Level 2)"
-  },
-  {
-    "objectID": "posts/20261228_PhotonicsWest2027/index.html#monday-february-1-2027",
-    "href": "posts/20261228_PhotonicsWest2027/index.html#monday-february-1-2027",
-    "title": "See You at SPIE Photonics West 2027!",
-    "section": "Monday, February 1, 2027",
-    "text": "Monday, February 1, 2027\nSix-wavelength, high-density, spot-view tomographic optical breast imaging system\n\nPresenter: Dr. Bin Deng\nPaper: 14412-21\nConference: Optical Tomography and Spectroscopy of Tissue XVII\nSession 6: Breast\nTime: 11:00–11:20 AM PST\nLocation: Room 306 (Moscone South, Level 3)\n\nImage reconstruction of breast diffuse optical tomography via implicit neural representations\n\nPresenter: Dr. Bin Deng\nPaper: 14412-24\nConference: Optical Tomography and Spectroscopy of Tissue XVII\nSession 6: Breast\nTime: 12:00–12:20 PM PST\nLocation: Room 306 (Moscone South, Level 3)"
   },
   {
     "objectID": "posts/20270108_PhotonicsWest2027/index.html",

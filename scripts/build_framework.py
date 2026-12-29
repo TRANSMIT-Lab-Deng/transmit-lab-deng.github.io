@@ -26,7 +26,7 @@ def T(x, y, s, cls, anchor='middle', fill=INK):
     out.append(f'<text x="{x:.1f}" y="{y:.1f}" class="{cls}" text-anchor="{anchor}" fill="{fill}">{s}</text>')
 
 
-def mark(cx, cy, size):   # the ring mark, same geometry as img/favicon.svg
+def mark(cx, cy, size):
     r = 24 / 64 * size; sw = 9 / 64 * size; gap = 16; start = -110
     for i, a in enumerate(['comm', 'mh', 'ip', 'meth', 'cs']):
         s = start + i * 72 + gap / 2; e = s + 72 - gap
@@ -93,6 +93,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {Hh}" class="
 </style>
 {chr(10).join(out)}
 </svg>'''
+os.makedirs('img', exist_ok=True)
 open('img/framework.svg', 'w', encoding='utf-8', newline='\n').write(svg + '\n')
 open('_framework.qmd', 'w', encoding='utf-8', newline='\n').write('```{=html}\n' + svg + '\n```\n')
 print('wrote img/framework.svg and _framework.qmd')

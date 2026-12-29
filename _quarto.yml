@@ -47,7 +47,7 @@ website:
   google-analytics: "G-K5TXS64QLN"
   site-url: https://transmit.uma.edu
   description: "The TRANSMIT Lab develops quantitative, multimodal imaging and sensing technologies for noninvasive diagnosis and treatment monitoring."
-  image: img/share.png
+  image: images/transmitlabwhite.png
   open-graph: true
   twitter-card:
     creator: "@bindeng"

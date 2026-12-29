@@ -8,10 +8,10 @@ This is a Quarto website. Edit the source files, not the generated site in
 - Root `.qmd` files: main website pages.
 - `people/`: profiles, alumni data, and shared profile templates.
 - `research/researchthemes/`: research-theme pages and images.
-- `posts/`: news posts, one directory per post named `YYYYMMDD` followed by a
-  descriptive handle (for example, `20260801pistarts`).
-- `data/` and `publications.bib`: publication and research data.
-- `scripts/`: scripts for building data and checking slides.
+- `posts/`: news posts, one directory per post named `YYYYMMDD_` followed by a
+  descriptive handle (for example, `20260801_PIStarts`).
+- `publications.bib`: publication data.
+- `scripts/`: the slide checker.
 - `_freeze/`: Quarto's cached execution results; keep these for frozen renders.
 - `docs/`: generated website output, committed for publication.
 
@@ -38,10 +38,3 @@ rendered. Set `CHROME` to the browser executable if it is not in a standard
 location. A full render can clean `docs/`, including pages without source;
 preserve any existing uncommitted output before running it.
 
-To update the homepage publication ring, install the R package `jsonlite` and
-the Python package `openpyxl`, then run:
-
-```sh
-Rscript scripts/bib2json.R
-python3 scripts/build_ring.py
-```

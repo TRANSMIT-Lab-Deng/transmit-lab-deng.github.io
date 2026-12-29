@@ -502,7 +502,7 @@ build_card <- function(
     tags$div(class = "content")
   )
 
-  tags$div(class = "pub-card", id = key, `data-key` = key, `data-label` = label, ttl_node, meta, actions, toggle_panel, payloads)   # id lets the homepage ring link straight to a paper
+  tags$div(class = "pub-card", id = key, `data-key` = key, `data-label` = label, ttl_node, meta, actions, toggle_panel, payloads)
 }
 
 years <- rows |>

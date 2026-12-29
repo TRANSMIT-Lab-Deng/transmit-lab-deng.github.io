@@ -658,4 +658,24 @@ Optical · Miguel Mireles &amp; Ouaad Abdelkebir<span class="when"> · since Fal
 
 
 
+<script>
+(() => {
+  function setExternalTarget(link) {
+    if ((link.protocol === 'http:' || link.protocol === 'https:') && link.hostname !== window.location.hostname) {
+      link.target = '_blank';
+      link.relList.add('noopener', 'noreferrer');
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('a[href]').forEach(setExternalTarget);
+  });
+
+  document.addEventListener('click', event => {
+    const link = event.target instanceof Element && event.target.closest('a[href]');
+    if (link) setExternalTarget(link);
+  }, true);
+})();
+</script>
+
 </body></html>

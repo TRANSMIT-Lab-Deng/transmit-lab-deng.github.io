@@ -9,15 +9,15 @@ toc: false
 <div class="home">
   <section class="hero">
     <div class="text">
-      <div class="eyebrow">Biomedical Engineering Department<br>University of Massachusetts Amherst</h1></div>
+      <div class="eyebrow">Department of Biomedical Engineering<br>University of Massachusetts Amherst</div>
       <h1 class="name">TRANSMIT Lab</h1>
-      <p class="lede">Our research integrates optical imaging, magnetic, resonance elastography, computational modeling, and advanced image analysis to characterize vascular, metabolic, and biomechanical tissue properties. </p>
-      <p class="director">Directed by <a href="people/staff/girard_jeffrey.html">Bin Deng</a>, Associate Professor of Biomedical Engineering</p>
+      <p class="lede">Our research integrates optical imaging, magnetic resonance elastography, computational modeling, and advanced image analysis to characterize vascular, metabolic, and biomechanical tissue properties. </p>
+      <p class="director">Directed by <a href="people/PI/deng_bin.html">Bin Deng</a>, Associate Professor of Biomedical Engineering</p>
       <div class="btns"><a class="primary" href="research.html">Our research</a><a href="opportunities.html">Join the lab</a></div>
           </div>   <!-- end of class="text" (line 17) -->
 
     <div class="hero-image">
-      <img src="images/transmitlabwhite.png" alt="TRANSMIT Lab logo" style="width: 500px; height: auto;">
+      <img src="images/transmitlabwhite.png" alt="TRANSMIT Lab logo" style="width: 500px; max-width: 100%; height: auto;">
     </div>
 
   </section>

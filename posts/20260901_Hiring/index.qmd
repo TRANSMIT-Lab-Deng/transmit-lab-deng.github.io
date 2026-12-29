@@ -1,0 +1,15 @@
+---
+title: "Now Hiring"
+description: "Multiple exciting research opportunities are available immediately at the TRANSMIT Lab"
+date: "2026-09-01"
+image: umass.jpg
+draft: false
+categories:
+  - Career
+---
+
+The TRANSMIT Lab at the University of Massachusetts Amherst is seeking motivated and curious researchers to join our interdisciplinary team. Multiple positions are available for [postdoctoral fellows](../../opportunities.qmd#postdocs) and [PhD students](../../opportunities.qmd#phds) interested in biomedical imaging, optical sensing, magnetic resonance imaging, computational modeling, and artificial intelligence. Through our connections with the [Institute for Applied Life Sciences (IALS)](https://www.umass.edu/ials/) at UMass Amherst and clinical collaborations with [UMass Chan Medical School](https://www.umassmed.edu/research/) and [Mass General Brigham](https://research.massgeneralbrigham.org/) in Boston, lab members have unique opportunities to engage in research spanning fundamental technology development to clinical translation.
+
+We welcome applicants from diverse academic backgrounds who are passionate about developing innovative imaging and sensing technologies to address unmet clinical needs. Prospective candidates are encouraged to explore our research areas and [contact us](../../contact.qmd) to discuss available opportunities.
+
+<img src="2026-11_PhD%20Position%20Flyer.png" class="img-fluid" alt="Hiring flyer">

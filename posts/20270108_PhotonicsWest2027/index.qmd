@@ -1,0 +1,54 @@
+---
+title: "See You at SPIE Photonics West 2027!"
+description: "The TRANSMIT Lab is heading to San Francisco to share our latest research at SPIE Photonics West 2027."
+date: "2027-01-08"
+image: photonics-west-logo.png
+draft: false
+categories:
+  - Conference
+---
+
+We are kicking off the new year at [SPIE Photonics West 2027](https://spie.org/conferences-and-exhibitions/photonics-west), taking place January 30–February 4 at the Moscone Center in San Francisco. Dr. Deng will give two talks highlighting recent research at the TRANSMIT Lab, chair a session on AI-enhanced multimodal imaging, and co-author a presentation by our colleagues at MGH.
+
+<img src="photonics-west-logo.png" class="img-fluid" alt="SPIE Photonics West logo" width="600">
+
+If you are attending Photonics West this year, come check out our presentations!
+
+## Saturday, January 30, 2027
+
+[**High channel count long wavelength interferometric diffuse correlation spectroscopy**](https://spie.org/photonics-west/presentation/High-channel-count-long-wavelength-interferometric-diffuse-correlation-spectroscopy/14416-4)
+
+- Presenter: Rachel Tan
+- Paper: 14416-4
+- Conference: Dynamics and Fluctuations in Biomedical Photonics XXIV
+- Session 1: Speckle and Diffuse Optical Methods for Hemodynamic Monitoring
+- Time: 9:50–10:10 AM PST
+- Location: Room 212 (Moscone South, Level 2)
+
+**Session Chair: AI Enhanced Multimodal Imaging**
+
+- Chair: Dr. Bin Deng
+- Conference 14407: Multimodal Biomedical Imaging XXII
+- Session 4: AI Enhanced Multimodal Imaging
+- Time: 4:10–5:50 PM PST
+- Location: Room 202 (Moscone South, Level 2)
+
+## Monday, February 1, 2027
+
+[**Six-wavelength, high-density, spot-view tomographic optical breast imaging system**](https://spie.org/photonics-west/presentation/Six-wavelength-high-density-spot-view-tomographic-optical-breast-imaging/14412-21)
+
+- Presenter: Dr. Bin Deng
+- Paper: 14412-21
+- Conference: Optical Tomography and Spectroscopy of Tissue XVII
+- Session 6: Breast
+- Time: 11:00–11:20 AM PST
+- Location: Room 306 (Moscone South, Level 3)
+
+[**Image reconstruction of breast diffuse optical tomography via implicit neural representations**](https://spie.org/photonics-west/presentation/Image-reconstruction-of-breast-diffuse-optical-tomography-via-implicit-neural/14412-24)
+
+- Presenter: Dr. Bin Deng
+- Paper: 14412-24
+- Conference: Optical Tomography and Spectroscopy of Tissue XVII
+- Session 6: Breast
+- Time: 12:00–12:20 PM PST
+- Location: Room 306 (Moscone South, Level 3)

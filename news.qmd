@@ -4,7 +4,7 @@ pagetitle: "News | TRANSMIT Lab"
 toc: false
 listing:
   - id: pinned
-    contents: "posts/hiring2026/index.qmd"
+    contents: "posts/20260901_Hiring/index.qmd"
     type: default
   - id: news
     contents: "posts/**/index.qmd"

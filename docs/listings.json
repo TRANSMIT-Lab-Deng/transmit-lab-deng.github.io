@@ -2,7 +2,7 @@
   {
     "listing": "/people.html",
     "items": [
-      "/people/staff/deng_bin.html",
+      "/people/PI/deng_bin.html",
       "/people/undergrad-students/abdelkebir_ouaad.html",
       "/people/undergrad-students/gelbstein_jessica.html",
       "/people/undergrad-students/kling_duncan.html",
@@ -12,10 +12,11 @@
   {
     "listing": "/news.html",
     "items": [
-      "/posts/hiring2026/index.html",
-      "/posts/miguelleaves2026/index.html",
-      "/posts/newlabmembers2026/index.html",
-      "/posts/pistarts2026/index.html"
+      "/posts/20260901_Hiring/index.html",
+      "/posts/20270108_PhotonicsWest2027/index.html",
+      "/posts/20261215_LabHolidayDinner/index.html",
+      "/posts/20261204_MMLeaves/index.html",
+      "/posts/20260801_PIStarts/index.html"
     ]
   },
   {
@@ -23,72 +24,14 @@
     "items": [
       "/research/researchthemes/mrelastography.html",
       "/research/researchthemes/nearinfraredopticalimaging.html",
-      "/research/researchthemes/quantitativemodeling copy.html",
+      "/research/researchthemes/quantitative-modeling.html",
       "/research/researchthemes/quantitativemodeling.html"
     ]
   },
   {
     "listing": "/people/alumni.html",
     "items": [
-      "/people/alumni/apostdoc/mireles_miguel.html"
-    ]
-  },
-  {
-    "listing": "/publications.html",
-    "items": [
-      "/posts/redesign2026/index.html",
-      "/posts/acii2024/index.html",
-      "/posts/whisper2024/index.html",
-      "/posts/whisper2024b/index.html",
-      "/posts/whisper2024c/index.html",
-      "/posts/whisper2024d/index.html",
-      "/posts/aps2024/index.html",
-      "/posts/moderation2022/index.html",
-      "/people/alumni.html",
-      "/people/staff/deng_bin.html",
-      "/resources.html",
-      "/people/undergrad-students/kling_duncan.html",
-      "/posts/dynamos/Presentation.html",
-      "/posts/dynamos/index.html",
-      "/posts/gpsp2023/index.html",
-      "/girard/index.html",
-      "/posts/google2022/index.html",
-      "/posts/hitop2024/index.html",
-      "/posts/hitop2025/index.html",
-      "/posts/vail2022/index.html",
-      "/posts/istss2025/index.html",
-      "/people/undergrad-students/gelbstein_jessica.html",
-      "/opportunities.html",
-      "/posts/mmm2024/index.html",
-      "/research/researchthemes/mrelastography.html",
-      "/mvac/index.html",
-      "/posts/mvac2023/index.html",
-      "/people/alumni/apostdoc/mireles_miguel.html",
-      "/posts/dischargeR01/index.html",
-      "/posts/suicideR21/index.html",
-      "/research/researchthemes/nearinfraredopticalimaging.html",
-      "/people/undergrad-students/abdelkebir_ouaad.html",
-      "/404.html",
-      "/people.html",
-      "/posts/postdoc2024/index.html",
-      "/people/grad-students/sharma_priya.html",
-      "/research/researchthemes/quantitativemodeling copy.html",
-      "/posts/recruitment2023/index.html",
-      "/posts/recruitment2024/index.html",
-      "/research.html",
-      "/posts/rowwise2023/index.html",
-      "/posts/sai2024/index.html",
-      "/posts/sas2024/index.html",
-      "/posts/sabbatical2026/index.html",
-      "/posts/tips2024/index.html",
-      "/posts/tenure2025/index.html",
-      "/posts/firacode/index.html",
-      "/contact.html",
-      "/research/researchthemes/quantitativemodeling.html",
-      "/posts/moderation2022/presentation.html",
-      "/posts/mvac2023/Presentation.html",
-      "/news.html",
-      "/index.html"
+      "/people/alumni/postdoc/mireles_miguel.html"
     ]
   }
 ]

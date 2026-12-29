@@ -1,0 +1,27 @@
+---
+title: "Farewell and Best Wishes, Miguel!"
+description: "Miguel Mireles begins a new chapter in his career at E Ink after more than two years of research with Dr. Deng."
+date: "2026-12-04"
+image: DeepTOBI_heart.jpg
+draft: false
+categories:
+  - Milestones
+  - Events
+format:
+  html:
+    toc: false
+---
+
+::: {style="display: flow-root;"}
+
+[Miguel](../../people/alumni/postdoc/mireles_miguel.qmd) began his journey with Dr. Deng in October 2024 as a Postdoctoral Fellow at the Martinos Center for Biomedical Imaging at MGH. He worked on the NIH-funded R01 project DeepTOBIDx: Deep Learning-Enhanced Multimodal Diagnostic Breast Imaging, contributing to the development of our next-generation multimodal tomographic optical breast imaging (TOBI) system. Among his many contributions was the design and construction of the system's 6-wavelength full frequency-domainoptical source box, shown below with a creative heart-shaped illumination pattern.
+
+<img src="DeepTOBI_heart.jpg" class="img-fluid" alt="Heart-shaped illumination pattern from the optical imaging system" style="float: left; width: 40%; max-width: 320px; margin: 0 1.5rem 1rem 0;">
+
+Miguel later transitioned to a Senior Research Fellow position at the TRANSMIT Lab at UMass Amherst, where he helped establish our new lab and mentored undergraduate researchers to build a standalone mini-RF detector device. December 4, 2026, marked Miguel's last day at the TRANSMIT Lab. We went out for dinner together to celebrate his time with us and wish him well as he transitions from academia to industry.
+
+<img src="20261124_LabDinner.jpeg" class="img-fluid" alt="Farewell dinner for Miguel" style="clear: both; float: left; width: 40%; max-width: 320px; margin: 0 1.5rem 1rem 0;">
+
+We are grateful for Miguel's hard work, creativity, and contributions to both our research projects and the establishment of the TRANSMIT Lab. It has been a pleasure working with him over the past two years, and we are excited to see what he accomplishes in his new role at E Ink Corperation.
+Thank you, Miguel, and best of luck with your new adventure! You will be missed!
+:::

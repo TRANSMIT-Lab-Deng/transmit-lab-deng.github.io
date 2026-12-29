@@ -23,9 +23,7 @@ execute:
 
 ## Publications
 
-All papers published by Bin Deng, organized by year. Click a paper's *title* to visit the publisher page. *Abstract*, *Citation*, and *BibTeX* reveal the summary, the APA reference, and the BibTeX entry (click again to close). *Preprint* links to a free author version and *Materials* to an open repository with data and code.
-
-[★ marks work led or co-led by our lab.]{style="font-size:0.9rem; color:#6d675f;"}
+[* indicates co-first or co-senior authorship.]{style="font-size:0.9rem; color:#6d675f;"}
 
 
 ```{r setup}
@@ -45,9 +43,11 @@ strip_braces <- function(x) {
 fmt_authors_card <- function(entry) {
   au <- entry$author
   if (is.null(au) || length(au) == 0) return(NA_character_)
+  marked <- trimws(unlist(strsplit(as.character(c(entry$cofirst, entry$cosenior)), ",", fixed = TRUE)))
   fmt_one <- function(a) {
     fam_vec <- a$family
-    if (length(fam_vec)) paste(as.character(fam_vec), collapse = " ") else ""
+    family <- if (length(fam_vec)) paste(as.character(fam_vec), collapse = " ") else ""
+    if (tolower(family) %in% tolower(marked)) paste0(family, "*") else family
   }
   pieces <- vapply(au, fmt_one, character(1))
   pieces <- pieces[nzchar(pieces)]
@@ -67,6 +67,7 @@ get_bibtex <- function(entry) {
     if (!is.null(e$note)) e$note <- NULL
     if (!is.null(e$Note)) e$Note <- NULL
     if (!is.null(e$categories)) e$categories <- NULL
+    if (!is.null(e$prefer_url)) e$prefer_url <- NULL
     txt <- paste0(utils::toBibtex(e), collapse = "\n")
     txt <- sub(",\\s*\\n?\\s*\\}$", "\n}", txt, perl = TRUE)
     txt <- gsub("\n{3,}", "\n\n", txt)
@@ -122,6 +123,10 @@ rows <- tibble(
   mutate(
     title        = map_chr(entry, ~ strip_braces(.x$title %||% "")),
     authors_card = map_chr(entry, fmt_authors_card),
+    label        = map_chr(entry, ~ {
+      value <- strip_braces(.x$label)
+      if (is.na(value) || !nzchar(trimws(value))) "Unlabeled" else trimws(value)
+    }),
     year         = map_chr(entry, ~ {
       y <- .x$year %||% .x$date %||% ""
       if (is.list(y)) y$year %||% "" else as.character(y)
@@ -132,6 +137,7 @@ rows <- tibble(
 
     doi          = map_chr(entry, ~ .x$doi %||% NA_character_),
     url_fallback = map_chr(entry, ~ .x$url %||% NA_character_),
+    prefer_url   = map_lgl(entry, ~ tolower(as.character(.x$prefer_url %||% "false")) == "true"),
 
     preprint_raw  = map_chr(entry, ~ { v <- .x$preprint;  if (is.null(v) || length(v)==0) NA_character_ else as.character(v[[1]]) }),
     materials_raw = map_chr(entry, ~ { v <- .x$materials; if (is.null(v) || length(v)==0) NA_character_ else as.character(v[[1]]) }),
@@ -152,9 +158,10 @@ rows <- tibble(
   mutate(
     doi_url = normalize_link(
       if_else(
-        !is.na(nz_chr(doi)),
-        as.character(str_glue("https://doi.org/{doi}")),
-        if_else(!is.na(nz_chr(preprint_url)), preprint_url, url_fallback)
+        prefer_url & !is.na(nz_chr(url_fallback)),
+        url_fallback,
+        if_else(!is.na(nz_chr(doi)), as.character(str_glue("https://doi.org/{doi}")),
+                if_else(!is.na(nz_chr(url_fallback)), url_fallback, preprint_url))
       )
     )
   ) |>
@@ -244,10 +251,12 @@ rows <- tibble(
 .pub-sidebar { margin: 8px 0 4px; }
 .pub-sidebar .quarto-listing-category { display: flex; flex-wrap: wrap; gap: 2px 14px; }
 .pub-sidebar .category { cursor: pointer; white-space: nowrap; }
+.pub-sidebar .pub-label-filter { white-space: normal; }
+.pub-sidebar .quarto-listing-category + .quarto-listing-category-title { margin-top: 1.25rem; }
 .pub-sidebar .category.active { font-weight: 600; }
 .pub-sidebar.floating {
-  position: fixed; top: 80px; width: 170px; margin: 0;
-  max-height: calc(100vh - 100px);
+  position: fixed; top: 120px; width: 170px; margin: 0;
+  max-height: calc(100vh - 140px);
   overflow-y: auto; overflow-x: hidden;
 }
 .pub-sidebar.floating .quarto-listing-category { display: block; }
@@ -387,36 +396,44 @@ window.addEventListener('DOMContentLoaded', placePubSidebar);
 window.addEventListener('load', placePubSidebar);
 window.addEventListener('resize', placePubSidebar);
 
-// Year filter: "All", a single non-numeric year (e.g. In Press), or a 5-year range
-function pubFilterYear(link) {
-  const d = link.dataset;
-  document.querySelectorAll('.pub-cat').forEach(a => {
+// The year and label filters combine; hide year headings with no matching cards.
+function pubFilter(link) {
+  const selector = link.classList.contains('pub-year-filter') ? '.pub-year-filter' : '.pub-label-filter';
+  document.querySelectorAll(selector).forEach(a => {
     const on = a === link;
     a.classList.toggle('active', on);
     a.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
+  const year = document.querySelector('.pub-year-filter.active').dataset;
+  const label = document.querySelector('.pub-label-filter.active').dataset;
   document.querySelectorAll('.year-group').forEach(g => {
     const title = g.querySelector('.year-title');
     const y = title ? title.id.replace(/^y-/, '') : '';
-    let show;
-    if (d.all) show = true;
-    else if (d.year !== undefined) show = y === d.year;
-    else { const n = parseInt(y, 10); show = !isNaN(n) && n >= +d.from && n <= +d.to; }
-    g.hidden = !show;
+    let yearMatches;
+    if (year.all) yearMatches = true;
+    else if (year.year !== undefined) yearMatches = y === year.year;
+    else { const n = parseInt(y, 10); yearMatches = !isNaN(n) && n >= +year.from && n <= +year.to; }
+    let hasMatches = false;
+    g.querySelectorAll('.pub-card').forEach(card => {
+      const show = yearMatches && (label.all || card.dataset.label === label.label);
+      card.hidden = !show;
+      hasMatches ||= show;
+    });
+    g.hidden = !hasMatches;
   });
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 document.addEventListener('click', function (evt) {
-  const link = evt.target.closest('.pub-cat');
+  const link = evt.target.closest('.pub-filter');
   if (!link) return;
   evt.preventDefault();
-  pubFilterYear(link);
+  pubFilter(link);
 }, false);
 document.addEventListener('keydown', function (evt) {
-  const link = evt.target.closest && evt.target.closest('.pub-cat');
+  const link = evt.target.closest && evt.target.closest('.pub-filter');
   if (!link || (evt.key !== 'Enter' && evt.key !== ' ')) return;
   evt.preventDefault();
-  pubFilterYear(link);
+  pubFilter(link);
 }, false);
 </script>
 ```
@@ -425,7 +442,7 @@ document.addEventListener('keydown', function (evt) {
 #| label: render-publications
 
 build_card <- function(
-  key, entry, title, authors_card, year, venue,
+  key, entry, title, authors_card, year, venue, label,
   abstract, bibtex,
   preprint_url = NA_character_, materials_url = NA_character_,
   doi_url = NA_character_, primary = FALSE, ...
@@ -435,7 +452,7 @@ build_card <- function(
 
   payloads <- tags$div(
     style = "display:none;",
-    tags$div(class = "payload-abstract", abstract %||% ""),
+    tags$div(class = "payload-abstract", if (is.na(abstract)) "" else abstract),
     tags$div(class = "payload-bibtex",  bibtex   %||% "")
   )
 
@@ -461,10 +478,10 @@ build_card <- function(
     if (isTRUE(primary)) tags$span(
       class = "lab-star",
       role  = "img",
-      title = "This project was led by the AffCom lab",
-      `aria-label` = "This project was led by the AffCom lab",
+      title = "This project was led by TRANSMIT Lab",
+      `aria-label` = "This project was led by TRANSMIT Lab",
       "★",
-      tags$span(class = "sr-only", " This project was led by the AffCom lab")
+      tags$span(class = "sr-only", " This project was led by TRANSMIT Lab")
     ),
     # Action links
     tags$a("Abstract", href = "#", `data-action`="abstract", role="button"),
@@ -485,7 +502,7 @@ build_card <- function(
     tags$div(class = "content")
   )
 
-  tags$div(class = "pub-card", id = key, `data-key` = key, ttl_node, meta, actions, toggle_panel, payloads)   # id lets the homepage ring link straight to a paper
+  tags$div(class = "pub-card", id = key, `data-key` = key, `data-label` = label, ttl_node, meta, actions, toggle_panel, payloads)   # id lets the homepage ring link straight to a paper
 }
 
 years <- rows |>
@@ -498,7 +515,7 @@ groups <- lapply(years, function(y) {
 
   subset_min <- subset |>
     select(
-      key, entry, title, authors_card, year, venue,
+      key, entry, title, authors_card, year, venue, label,
       abstract, bibtex,
       preprint_url, materials_url, doi_url, primary
     )
@@ -524,9 +541,9 @@ other_years <- rows |>
   filter(is.na(suppressWarnings(as.integer(year)))) |>
   count(year, name = "n")
 
-year_link <- function(label, n, active = FALSE, ...) {
+filter_link <- function(label, n, filter_class, active = FALSE, ...) {
   tags$div(
-    class = if (active) "category pub-cat active" else "category pub-cat",
+    class = paste("category pub-filter", filter_class, if (active) "active"),
     role = "button", tabindex = "0",
     `aria-pressed` = if (active) "true" else "false",
     ...,
@@ -535,16 +552,23 @@ year_link <- function(label, n, active = FALSE, ...) {
 }
 
 sidebar <- tags$aside(
-  class = "pub-sidebar", `aria-label` = "Filter publications by year",
+  class = "pub-sidebar", `aria-label` = "Filter publications by year and label",
   tags$h5(class = "quarto-listing-category-title", "Years"),
   tags$div(
     class = "quarto-listing-category category-default",
-    year_link("All", nrow(rows), active = TRUE, `data-all` = "true"),
+    filter_link("All", nrow(rows), "pub-year-filter", active = TRUE, `data-all` = "true"),
     lapply(seq_len(nrow(other_years)), function(i)
-      year_link(str_to_title(other_years$year[i]), other_years$n[i], `data-year` = other_years$year[i])),
+      filter_link(str_to_title(other_years$year[i]), other_years$n[i], "pub-year-filter", `data-year` = other_years$year[i])),
     lapply(seq_len(nrow(year_bins)), function(i)
-      year_link(paste0(year_bins$from[i], "\u2013", year_bins$to[i]), year_bins$n[i],
+      filter_link(paste0(year_bins$from[i], "\u2013", year_bins$to[i]), year_bins$n[i], "pub-year-filter",
                 `data-from` = year_bins$from[i], `data-to` = year_bins$to[i]))
+  ),
+  tags$h5(class = "quarto-listing-category-title", "Labels"),
+  tags$div(
+    class = "quarto-listing-category category-default",
+    filter_link("All", nrow(rows), "pub-label-filter", active = TRUE, `data-all` = "true"),
+    lapply(split(rows, rows$label), function(group)
+      filter_link(group$label[1], nrow(group), "pub-label-filter", `data-label` = group$label[1]))
   )
 )
 
@@ -558,7 +582,8 @@ browsable(tags$div(
 ```{r}
 #| label: structured-data
 # JSON-LD (schema.org ScholarlyArticle for each paper) so search engines and crawlers get clean fields
-page_url <- "https://affcom.ku.edu/publications.html"
+site_url <- sub("/+$", "", yaml::read_yaml("_quarto.yml")$website$`site-url`)
+page_url <- paste0(site_url, "/publications.html")
 drop_null <- function(x) x[!vapply(x, is.null, logical(1))]
 nz <- function(x) if (length(x) == 1 && !is.na(x) && nzchar(x)) x else NULL
 person <- function(a) {
@@ -587,7 +612,7 @@ graph <- unname(pmap(rows |> select(key, entry, title, year, venue, abstract, pr
 ld <- list(
   `@context` = "https://schema.org",
   `@graph` = c(list(list(`@type` = "CollectionPage", `@id` = page_url, url = page_url, name = "Publications",
-                         about = list(`@type` = "ResearchOrganization", name = "Affective Communication & Computing Lab", url = "https://affcom.ku.edu/"))), graph)
+                         about = list(`@type` = "ResearchOrganization", name = "TRANSMIT Lab", url = paste0(site_url, "/")))), graph)
 )
 tags$script(type = "application/ld+json", HTML(jsonlite::toJSON(ld, auto_unbox = TRUE, pretty = FALSE)))
 ```

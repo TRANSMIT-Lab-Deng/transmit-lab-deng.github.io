@@ -8,31 +8,27 @@ image: abdelkebir_ouaad.jpeg
 started: September 2026
 ended: Current
 toc: false
-resources:
-- gray_cv.pdf
 links:
-- icon: website
+- icon: envelope
   text: email
   href: mailto:ouaadabdelke@umass.edu
-- icon: website
-  text: linkedin
+- icon: linkedin
+  text: LinkedIn
   href: https://www.linkedin.com/in/ouaad-abdelkebir-3a1540227/
 ---
 
 ```{=html}
-<nav aria-label="breadcrumb">
+<nav class="people-breadcrumb" aria-label="breadcrumb">
   <ol class="breadcrumb">
     <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
     <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
-    <li class="breadcrumb-item active">Undergraduate Students</li>
+    <li class="breadcrumb-item"><a href="../../people.html#undergraduate-students">Undergraduate Students</a></li>
     <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
   </ol>
 </nav>
 ```
 
 {{< include /people/_profile_header.qmd >}}
-
-## Publications & Presentations
 
 
 ## Education

@@ -1,38 +1,34 @@
 ---
 title: Priya Sharma
 sortby: Sharma, Priya
-subtitle: Grad Student
+subtitle: Master Student
 program: Electrical & Computer Engineering
 family: Sharma
 image: sharma_priya.jpg
 started: November 2026
 ended: Current
 toc: false
-resources:
-- gray_cv.pdf
 links:
-- icon: website
+- icon: envelope
   text: email
   href: mailto:priyas@umass.edu
-- icon: website
-  text: linkedin
+- icon: linkedin
+  text: LinkedIn
   href: https://www.linkedin.com/in/priya-sharma-9484bb224/
 ---
 
 ```{=html}
-<nav aria-label="breadcrumb">
+<nav class="people-breadcrumb" aria-label="breadcrumb">
   <ol class="breadcrumb">
     <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
     <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
-    <li class="breadcrumb-item active">Graduate Students</li>
+    <li class="breadcrumb-item"><a href="../../people.html#graduate-students">Graduate Students</a></li>
     <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
   </ol>
 </nav>
 ```
 
 {{< include /people/_profile_header.qmd >}}
-
-## Publications & Presentations
 
 
 ## Education

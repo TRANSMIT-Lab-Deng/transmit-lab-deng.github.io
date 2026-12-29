@@ -1,0 +1,19 @@
+---
+title: "That's a Wrap on Our First Semester!"
+description: "The TRANSMIT Lab wraps up its first semester at UMass Amherst with a celebratory dinner at IYA."
+date: "2026-12-15"
+image: 20261215_LabHolidayDinner.jpeg
+draft: false
+categories:
+  - Events
+---
+
+What better way to celebrate the end of our first semester than with good food and great company? The TRANSMIT Lab got together for dinner at IYA to wrap up Fall 2026 and celebrate the beginnings of our new lab at UMass Amherst.
+
+<img src="20261215_LabHolidayDinner.jpeg" class="img-fluid" alt="TRANSMIT Lab holiday dinner" width="600">
+
+A big thank you to [Duncan](../../people/undergrad-students/kling_duncan.qmd), [Ouaad](../../people/undergrad-students/abdelkebir_ouaad.qmd), and [Jessica](../../people/undergrad-students/gelbstein_jessica.qmd) for being part of our journey from the very beginning and helping get the lab up and running. A special shout-out to Jessica, the secret architect behind our lab website — yes, the very website you're reading right now!
+
+It's been a busy but rewarding first semester, and we're looking forward to more science, new faces, and many more lab dinners in 2027.
+
+Happy holidays from the TRANSMIT Lab!

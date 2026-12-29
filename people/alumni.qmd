@@ -2,27 +2,18 @@
 pagetitle: "Alumni"
 toc: false
 listing:
-  - id: undergrad-students
-    contents: "alumni/aundergrad-students/*.qmd"
-    template: _card.ejs
-    sort: sortby
-  - id: grad-students
-    contents:
-      - alumni/agrad-students/*.qmd
-    template: _card.ejs
-    sort: sortby
   - id: postdoc-fellows
     contents:
-      - alumni/apostdoc/*.qmd
+      - alumni/postdoc/*.qmd
     template: _card.ejs
     sort: sortby
 ---
 
 ```{=html}
-<nav aria-label="breadcrumb">
+<nav class="people-breadcrumb" aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
-    <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../people.html">People</a></li>
     <li class="breadcrumb-item active">Alumni</li>
   </ol>
 </nav>
@@ -30,23 +21,10 @@ listing:
 
 ## Alumni
 
-### Undergraduate Students
-
-::: {.undergrad-students}
-:::{#undergrad-students}
-:::
-:::
-
-### Graduate Students
-
-::: {.grad-students}
-:::{#grad-students}
-:::
-:::
-
 ### Postdoctoral Fellows
 
 ::: {.postdoc-fellows}
 :::{#postdoc-fellows}
 :::
 :::
+

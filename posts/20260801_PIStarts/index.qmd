@@ -1,0 +1,20 @@
+---
+title: "Dr. Bin Deng Joins UMass Amherst"
+description: "Dr. Bin Deng, Associate Professor of Biomedical Engineering, is establishing the TRANSMIT Lab at UMass Amherst."
+date: "2026-08-01"
+image: deng_bin.jpg
+draft: false
+categories:
+  - Milestones
+format:
+  html:
+    toc: false
+---
+
+::: {style="display: flow-root;"}
+<img src="deng_bin.jpg" class="img-fluid" alt="Dr. Bin Deng" style="float: left; width: 40%; max-width: 300px; margin: 0 1.5rem 1rem 0;">
+
+In Fall 2026, Dr. Bin Deng will be joining the Department of Biomedical Engineering at the University of Massachusetts Amherst as an Associate Professor. Before coming to Amherst, Dr. Deng worked at the [Athinoula A. Martinos Center for Biomedical Imaging](https://www.martinos.org/) at [Massachusetts General Hospital (MGH)](https://www.massgeneral.org/) and [Harvard Medical School](https://hms.harvard.edu/), where her research focused on developing diffuse optical imaging and spectroscopy, magnetic resonance elastography, and mutiparametric imaging to monitor treatment response in breast and brain tumors.
+
+At UMass Amherst, Dr. Deng is establishing the TRANSMIT Lab to continue and expand her research in translational biomedical imaging and sensing. Her lab brings together expertise in optical engineering, magnetic resonance imaging, wearable sensing, biomedical instrumentation, computational modeling, and artificial intelligence to develop new ways of measuring tissue physiology, function, and biomechanics. Through connections with the [Institute for Applied Life Sciences (IALS)](https://www.umass.edu/ials/) at UMass Amherst, her appointment as Adjunct Associate Professor of Radiology at [UMass Chan Medical School](https://www.umassmed.edu/), and her continued affiliation with [MGH](https://www.massgeneral.org/), Dr. Deng aims to foster cross-institutional collaborations that bridge engineering innovation, biomedical discovery, and clinical translation, with the broader goal of improving patient care and making health monitoring more accessible to the general public.
+:::

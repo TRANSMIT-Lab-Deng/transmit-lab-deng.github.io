@@ -15,57 +15,165 @@ toc: false
 
 ## Join the Lab
 
-We welcome students with backgrounds in Biomedical Engineering, Physics, Electrical Engineering, or a closely related discipline. Join us to develop next-generation biomedical imaging technologies and translate engineering innovation into better patient care.
+The TRANSMIT Lab is growing! We currently have **multiple research openings** for postdoctoral fellows, graduate students, and undergraduate researchers. We welcome motivated and curious individuals from diverse academic backgrounds who share our passion for biomedical imaging, wearable sensing, computational modeling, and artificial intelligence. With access to state-of-the-art research facilities at UMass Amherst's [Institute for Applied Life Sciences (IALS)](https://www.umass.edu/ials/) and clinical collaborations with [UMass Chan Medical School](https://www.umassmed.edu/research/) and [Mass General Brigham](https://research.massgeneralbrigham.org/), our lab offers opportunities to pursue interdisciplinary research that bridges engineering innovation and real-world health applications.
 
-::: {.opp-card .opp-ug}
+Explore our current openings below and consider becoming one of our next TRANSMITters!
+
+
+::::: {.panel-tabset .opp-tabs}
+
+### Postdocs
+
+:::: {#postdocs .opp-card .opp-post}
 ::: {.opp-side}
-### Undergraduate Students
+One position available immediately.
+:::
+::: {.opp-body}
+The TRANSMIT Lab is seeking a highly motivated and independent postdoctoral researcher to contribute to our NIH R01-funded project, DeepTOBIDx, which aims to develop and clinically translate next-generation multimodal optical breast imaging technologies. The successful candidate will take a leading role in optical instrumentation development, system integration, experimental validation, and clinical translation.
 
+**Required Qualifications**
+
+- PhD in Biomedical Engineering, Electrical Engineering, Optical Engineering, Physics, or a related discipline.
+- Strong hands-on experience in optical instrumentation, system development, and hardware integration.
+- Proficiency in MATLAB, Python, or other programming languages for data acquisition and analysis.
+- Strong scientific writing skills for manuscript preparation and grant proposal development.
+- Ability to conduct independent research, collaborate across disciplines, and mentor junior researchers.
+
+**Preferred Qualifications**
+
+- Experience in near-infrared spectroscopy, diffuse optical tomography, or biomedical optical imaging.
+- Familiarity with optoelectronics, RF electronics, circuit design, or PCB prototyping.
+- Experience in computational modeling, or optical image reconstruction.
+
+Interested candidates should email their CV and a brief statement of research interests to Dr. Deng. Applications will be reviewed on a rolling basis until the position is filled.
+
+:::
+::: {.opp-side}
+```{=html}
+<div class="btns"><a class="primary" href="mailto:bindeng@umass.edu">Apply Now</a></div>
+```
+:::
+::::
+
+
+### PhDs
+
+:::: {#phds .opp-card .opp-grad}
+::: {.opp-side}
+Three open positions for Fall 2027 admission.
+**Application Deadline: January 15, 2027**
+:::
+::: {.opp-body}
+The TRANSMIT Lab is seeking motivated PhD candidates to pursue doctoral research in one of the following research tracks:
+
+
+### 1. Biomedical Optical Imaging and Instrumentation
+
+
+
+- **Background:** Biomedical Engineering, Electrical and Computer Engineering, Optical Engineering, or related disciplines.
+- **Research focus:** Development of multimodal optical imaging systems, near-infrared spectroscopy, optical blood flow imaging, and wearable sensing technologies.
+- **Desirable skills:** Optical instrumentation, electronic circuit design, PCB prototyping, embedded systems, and hardware control.
+
+### 2. Magnetic Resonance Imaging and Elastography
+
+- **Background:** Physics, Biomedical Engineering, Electrical Engineering, Mechanical Engineering, or related disciplines.
+- **Research focus:** Development of quantitative MRI and magnetic resonance elastography (MRE) technologies for tissue characterization, cancer imaging, and neuroimaging.
+- **Desirable skills:** Imaging physics, MR pulse sequence development, signal processing, wave mechanics, and numerical modeling.
+
+### 3. Computational Imaging and Artificial Intelligence
+
+- **Background:** Computer Engineering, Computer Science, Data Science, Biomedical Engineering, or related disciplines.
+- **Research focus:** Physics-based and AI-driven medical image reconstruction, inverse problems, multimodal image analysis, and quantitative imaging biomarker development.
+- **Desirable skills:** Python, MATLAB, deep learning frameworks (e.g., PyTorch), numerical optimization, and scientific computing.
+
+**General Qualifications**
+
+- Bachelor's or master's degree in a relevant engineering or scientific discipline.
+- Fulfillment of the UMass Amherst Biomedical Engineering PhD admission requirements.
+- Strong analytical, problem-solving, and communication skills.
+- Intellectual curiosity, initiative, and a commitment to rigorous and reproducible research.
+  
+**How to Apply**
+
+Prospective candidates are encouraged to contact Dr. Deng with the following materials before submitting a formal application:
+
+- CV or résumé
+- Academic transcripts (unofficial copies are acceptable for initial consideration)
+- A brief statement of research interests indicating the preferred research track
+
+For formal application procedures, deadlines, and eligibility requirements, please visit the [UMass Amherst Biomedical Engineering PhD Admissions page](https://www.umass.edu/engineering/academics/phd-biomedical-engineering/bme-phd-application-notes).
+
+:::
+::: {.opp-side}
+```{=html}
+<div class="btns"><a class="primary" href="https://www.umass.edu/engineering/biomedical-engineering">Learn More about BME at UMass Amherst</a><a class="primary" href="https://www.umass.edu/graduate/apply/how-apply">Apply Now</a></div>
+```
+:::
+::::
+
+
+### Undergrads
+
+:::: {#undergrads .opp-card .opp-ug}
+::: {.opp-side}
 Learn research by doing it, earn credit, and build toward a thesis.
-
-```{=html}
-<div class="btns"><a class="primary" href="mailto:bindeng@umass.edu">Apply now</a></div>
-```
 :::
 ::: {.opp-body}
-Undergraduates from Psychology, Behavioral Neuroscience, and other departments join the lab as research assistants. They learn the scientific method by helping to collect and process data, attend weekly lab meetings, and can enroll in PSYC 480 for credit.
+The TRANSMIT Lab welcomes undergraduate students from Biomedical Engineering, Electrical and Computer Engineering, Computer Science, Physics, and related disciplines. Students gain hands-on research experience through biomedical instrumentation development, experimental measurements, computational modeling, data analysis, and software development. Undergraduate researchers participate in lab meetings, work alongside graduate students and postdoctoral researchers, and may earn independent study credits.
 
-Assistants can expect a letter of recommendation describing their contributions (please allow one month), and advanced assistants sometimes earn co-authorship on conference presentations.
+Students who demonstrate sustained commitment and meaningful scientific contributions may have opportunities to co-author conference presentations and peer-reviewed publications. Honors students may also pursue an independent research project or complete an honors thesis under Dr. Deng’s supervision.
 
-Honors students may complete a senior thesis under Dr. Girard's supervision; many have won awards from the [Center for Undergraduate Research](https://ugresearch.ku.edu/) and presented at the [Undergraduate Research Symposium](https://ugresearch.ku.edu/student/share/symposium).
+Interested students should email Dr. Deng with a résumé and a brief description of their research interests and relevant skills. Prior research experience is not required; curiosity, initiative, reliability, and a willingness to learn are highly valued.
+
 :::
-:::
-
-::: {.opp-card .opp-grad}
 ::: {.opp-side}
-### Prospective Graduate Students
-
-Doctoral training in the BBQ and CPS concentrations.
-
 ```{=html}
-<div class="btns"><a class="primary" href="https://www.umass.edu/graduate/academics/biomedical-engineering">Learn more</a></div>
+<div class="btns"><a class="primary" href="mailto:bindeng@umass.edu">Find Your Research Match</a></div>
 ```
 :::
-::: {.opp-body}
-[UMass Amherst Biomedical Engineering](https://www.umass.edu/graduate/academics/biomedical-engineering) grants PhDs in three concentrations: Brain, Behavior, and Quantitative Science (BBQ); Clinical Psychological Science (CPS); and Social Psychology. There is no terminal master's degree, and CPS focuses on adult psychopathology.
+::::
 
-Dr. Girard advises students in BBQ and CPS and is a strong match for students whose interests span both, such as clinical students drawn to advanced methods or quantitative students drawn to medical applications.
-
-Students take coursework in the department, do research in the lab, and contribute to ongoing projects; each admissions cycle is announced on the [News](news.qmd) page.
-:::
-:::
-
-::: {.opp-card .opp-post}
-::: {.opp-side}
-### Postdocs and Staff
-
-Positions open as funding permits.
+:::::
 
 ```{=html}
-<div class="btns"><a href="mailto:bindeng@umass.edu">Ask about openings</a></div>
+<script>
+(() => {
+  const tabs = document.querySelectorAll('.panel-tabset.opp-tabs > .nav-tabs [role="tab"]');
+  const storageKey = 'opportunities-active-tab';
+
+  function tabForHash() {
+    const target = document.getElementById(window.location.hash.slice(1));
+    const panel = target && target.closest('.tab-pane');
+    return Array.from(tabs).find(tab => panel && tab.getAttribute('aria-controls') === panel.id);
+  }
+
+  tabs.forEach(tab => {
+    tab.addEventListener('shown.bs.tab', () => {
+      sessionStorage.setItem(storageKey, tab.textContent.trim());
+      const linkedTab = tabForHash();
+      if (linkedTab && linkedTab !== tab) {
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        const anchor = panel.querySelector('.opp-card[id]');
+        if (anchor) history.replaceState(history.state, '', '#' + anchor.id);
+      }
+    });
+  });
+
+  window.addEventListener('pageshow', () => {
+    const saved = sessionStorage.getItem(storageKey);
+    const tab = tabForHash() || Array.from(tabs).find(item => item.textContent.trim() === saved);
+    if (tab && !tab.classList.contains('active')) {
+      bootstrap.Tab.getOrCreateInstance(tab).show();
+    }
+  });
+
+  window.addEventListener('hashchange', () => {
+    const tab = tabForHash();
+    if (tab && !tab.classList.contains('active')) {
+      bootstrap.Tab.getOrCreateInstance(tab).show();
+    }
+  });
+})();
+</script>
 ```
-:::
-::: {.opp-body}
-Postdoctoral and staff positions are announced on the [News](news.qmd) page as they open. Questions about upcoming positions are welcome by email.
-:::
-:::

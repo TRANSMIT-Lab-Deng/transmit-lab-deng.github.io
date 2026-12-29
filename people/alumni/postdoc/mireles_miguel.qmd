@@ -1,0 +1,62 @@
+---
+title: Miguel Mireles
+sortby: 2026
+subtitle: Senior Research Fellow
+program: Biomedical Engineering
+family: Mireles
+image: mireles_miguel.jpg
+aliases:
+  - ../apostdoc/mireles_miguel.html
+started: October 2024
+ended: December 2026
+toc: false
+links:
+- icon: linkedin
+  text: LinkedIn
+  href: https://www.linkedin.com/in/miguel-mireles-09a68037/
+---
+
+```{=html}
+<nav class="people-breadcrumb" aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../../../people.html">People</a></li>
+    <li class="breadcrumb-item"><a href="../../alumni.html">Alumni</a></li>
+    <li class="breadcrumb-item"><a href="../../alumni.html#postdoctoral-fellows">Postdoctoral Fellows</a></li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+
+{{< include /people/_profile_header.qmd >}}
+## Positions
+
+::: {.timeline}
+- **University of Massachusetts Amherst** | Amherst, MA, USA<br />
+  Senior Research Fellow | 2026<br />
+
+- **Massachusetts General Hospital** | Boston, MA, USA<br />
+  Postdoctoral Research Fellow | 2024–2026<br />
+
+- **Northeastern University** | Boston, USA<br />
+  Postdoctoral Research Fellow | 2019–2024<br />
+
+:::
+
+
+## Education
+
+::: {.timeline}
+- **Institute of Photonic Sciences (ICFO)** | Castelldefels, Spain<br />
+  PhD in Photonics | 2013–2018<br />
+
+- **Institute for Optical Communication Research (IICO)** | San Luis Potosí, Mexico<br />
+  Master in Applied Sciences, Optoelectronics Instrumentation | 2010–2012<br />
+
+- **Universidad Autónoma de San Luis Potosí (UASLP)** | San Luis Potosí, Mexico<br />
+  Bachelor in Electronics Engineer, Instrumentation & Control | 2006–2010<br />
+  Cum Laude
+:::
+
+
+{{< include /people/_profile_pubs.qmd >}}

@@ -1,0 +1,75 @@
+---
+title: Bin Deng
+sortby: '1'
+subtitle: Lab Director
+program: Associate Professor of Biomedical Engineering · UMass Amherst
+image: deng_bin.jpg
+family: Deng
+toc: false
+pubs: primary
+pubs_first: true
+pubs_recent: 1
+pubs_max: 12
+links:
+- icon: envelope
+  text: email
+  href: mailto:bindeng@umass.edu
+- icon: orcid
+  text: ORCID
+  href: https://orcid.org/0000-0001-8347-1104
+- icon: github
+  text: GitHub
+  href: https://github.com/TRANSMIT-Lab-Deng
+- icon: linkedin
+  text: LinkedIn
+  href: https://www.linkedin.com/in/bindeng/
+---
+
+```{=html}
+<nav class="people-breadcrumb" aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
+    <li class="breadcrumb-item"><a href="../../people.html#lab-director">Lab Director</a></li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+
+{{< include /people/_profile_header.qmd >}}
+
+**Office Location**: LSL S625
+
+Dr. Deng is a biomedical imaging scientist with expertise in near-infrared optics, magnetic resonance imaging and elastography, biomedical instrumentation, and computational modeling. Her research focuses on developing quantitative imaging and sensing technologies that reveal vascular, metabolic, and biomechanical properties of living tissues that are otherwise inaccessible through conventional clinical methods. Her work spans the entire translational research pipeline, from imaging system design and computational method development to prospective clinical studies in patients with breast cancer and glioblastoma. She has established her independent research career through sustained NIH support, from a K01 Career Development Award to leading R21 and R01 research projects. Her research has also been supported by the inaugural United Imaging–Martinos Innovation Award and the NVIDIA Academic GPU Grant. Her broader research vision is to establish imaging and sensing technologies that transform how we detect disease, assess therapeutic efficacy, and monitor human health in both clinical and everyday settings.
+
+## Academic Positions
+
+::: {.timeline}
+- **University of Massachusetts Amherst** | Amherst, MA, USA<br />
+  Associate Professor of Biomedical Engineering | 2026–Current<br />
+
+- **University of Massachusetts Chan Medical School** | Worcester, MA, USA<br />
+  Adjunct Associate Professor of Radiology | 2026–Current<br />
+
+- **Northeastern University** | Boston, MA, USA<br />
+  Adjunct Lecturer | 2025–2026<br />
+
+- **Harvard Medical School** | Boston, MA, USA<br />
+  Visiting Associate Professor | 2026–Current<br />
+  Assistant Professor | 2024–2026<br />
+  Instructor | 2018–2024<br />
+:::
+
+## Education
+
+::: {.timeline}
+- **Syracuse University** | Syracuse, NY, USA<br />
+  PhD in Bioengineering and Biomedical Engineering 
+
+- **Tianjin University (天津大学)** | Tianjin, China<br />
+  MS in Precision Instrument & Optoelectronics Engineering 
+
+- **Tianjin University (天津大学)** | Tianjin, China<br />
+  BS in Biomedical Engineering 
+:::
+

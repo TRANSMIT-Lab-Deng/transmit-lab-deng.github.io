@@ -4,7 +4,7 @@ pagetitle: "People"
 toc: false
 listing:
   - id: director
-    contents: "people/staff/*.qmd"
+    contents: "people/PI/*.qmd"
     template: people/_card.ejs
     sort: sortby
   - id: undergrad-students
@@ -20,7 +20,7 @@ listing:
 ---
 
 ```{=html}
-<nav aria-label="breadcrumb">
+<nav class="people-breadcrumb" aria-label="breadcrumb">
   <ol class="breadcrumb">
     <li class="breadcrumb-item"><a href="index.html">Home</a></li>
     <li class="breadcrumb-item active" aria-current="page">People</li>
@@ -28,51 +28,34 @@ listing:
 </nav>
 ```
 
-## People
-
-A small group with a wide reach working on one set of questions. Click a person for their profile and publications.
-
-### Lab Director
+## Lab Director
 
 ::: {.director}
 :::{#director}
 :::
 :::
 
-### Undergraduate Students
-
-::: {.student}
-:::{#undergrad-students}
-:::
-:::
-
-### Graduate Students
+## Graduate Students
 
 ::: {.student}
 :::{#grad-students}
 :::
 :::
 
-```{r assistants}
-#| echo: false
-#| results: asis
-assistants <- read.csv("people/assistants.csv")
-if (nrow(assistants) > 0) {   # the section appears only when the lab has research assistants
-  cat('
+## Undergraduate Students
 
-### Research Assistants
+::: {.student}
+:::{#undergrad-students}
+:::
+:::
 
-<ul class="ra-list">', paste0('<li><span class="name">', sub("^(.*), (.*)$", "\\2 \\1", assistants$Name), '</span><span class="meta">', assistants$Role, " · since ", sub("^\\d{4}[a-c] \\((\\w+)\\)$", "\\1", assistants$Started), " ", substr(assistants$Started, 1, 4), '</span></li>', collapse = ""), '</ul>', sep = "")
-}
-```
-
-### Alumni
+## Alumni
 
 ```{r alumni-count}
 #| echo: false
 #| results: asis
 al <- read.csv("people/alumni.csv")
-cat(sprintf('<p>%d people have been part of the lab since 2026.</p>
+cat(sprintf('<p>%d TRANSMITters have contributed to the lab since 2026.</p>
 <p><a class="alumni-link" href="people/alumni.html">See all alumni &rarr;</a></p>', nrow(al)))
 ```
 

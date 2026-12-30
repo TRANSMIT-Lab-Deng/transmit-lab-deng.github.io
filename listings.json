@@ -1,0 +1,28 @@
+[
+  {
+    "listing": "/people/alumni.html",
+    "items": [
+      "/people/alumni/postdoc/mireles_miguel.html"
+    ]
+  },
+  {
+    "listing": "/news.html",
+    "items": [
+      "/posts/20260901_Hiring/index.html",
+      "/posts/20270108_PhotonicsWest2027/index.html",
+      "/posts/20261215_LabHolidayDinner/index.html",
+      "/posts/20261204_MMLeaves/index.html",
+      "/posts/20260801_PIStarts/index.html"
+    ]
+  },
+  {
+    "listing": "/people.html",
+    "items": [
+      "/people/PI/deng_bin.html",
+      "/people/undergrad-students/abdelkebir_ouaad.html",
+      "/people/undergrad-students/gelbstein_jessica.html",
+      "/people/undergrad-students/kling_duncan.html",
+      "/people/grad-students/sharma_priya.html"
+    ]
+  }
+]

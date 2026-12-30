@@ -1,0 +1,15 @@
+{
+  "hash": "58148d1a1f11a29ea56dd97b27099842",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\npagetitle: \"Alumni\"\ntoc: false\n---\n\n```{=html}\n<nav aria-label=\"breadcrumb\">\n  <ol class=\"breadcrumb\">\n    <li class=\"breadcrumb-item\"><a href=\"../index.html\">Home</a></li>\n    <li class=\"breadcrumb-item\"><a href=\"../people.html\">People</a></li>\n    <li class=\"breadcrumb-item active\" aria-current=\"page\">Alumni</li>\n  </ol>\n</nav>\n```\n\n## Alumni\n\nFormer members of the lab, by role, with the terms they were with us.\n\n\n### Postdoctoral Fellows <span class=\"count\">1</span>\n\n<ul class=\"alumni-list\"><li><span class=\"name\">Miguel Mireles</span><span class=\"years\">Fall 2026</span></li></ul>\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

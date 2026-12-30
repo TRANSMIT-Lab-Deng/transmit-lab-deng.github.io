@@ -5,6 +5,8 @@
 m <- rmarkdown::metadata
 esc <- function(x) htmltools::htmlEscape(as.character(x))
 role <- paste(Filter(nzchar, c(m$subtitle %||% "", m$program %||% "")), collapse = " · ")
+# Preserve explicit line breaks without allowing other HTML in profile metadata.
+role <- gsub("&lt;br /&gt;", "<br>", esc(role), fixed = TRUE)
 when <- if (!is.null(m$started)) {
   if (is.null(m$ended) || identical(m$ended, "Current")) paste("since", m$started) else paste(m$started, "to", m$ended)
 } else ""
@@ -24,7 +26,7 @@ cat(sprintf(
 
 <header class="profile-head"><img src="%s" alt="Photo of %s"><div class="profile-id"><h1>%s</h1><p class="role">%s%s</p><div class="plinks">%s</div></div></header>
 ',
-  esc(m$image), esc(m$title), esc(m$title), esc(role), if (nzchar(when)) paste0('<span class="when"> · ', esc(when), '</span>') else "",
+  esc(m$image), esc(m$title), esc(m$title), role, if (nzchar(when)) paste0('<span class="when"> · ', esc(when), '</span>') else "",
   paste(links, collapse = "")
 ))
 ```

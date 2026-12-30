@@ -42,14 +42,14 @@ website:
         aria-label: GitHub
         href: https://github.com/TRANSMIT-Lab-Deng
   google-analytics: "G-K5TXS64QLN"
-  site-url: https://transmit.uma.edu
+  site-url: https://transmit-lab-deng.github.io
   description: "The TRANSMIT Lab develops quantitative, multimodal imaging and sensing technologies for noninvasive diagnosis and treatment monitoring."
   image: images/transmitlabwhite.png
   open-graph: true
   twitter-card:
     creator: "@bindeng"
     card-style: summary_large_image
-  repo-url: https://github.com/TRANSMIT-Lab-Deng
+  repo-url: https://github.com/TRANSMIT-Lab-Deng/transmit-lab-deng.github.io
 
 format:
   html:

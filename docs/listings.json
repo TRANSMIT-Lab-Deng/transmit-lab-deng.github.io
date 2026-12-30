@@ -1,12 +1,8 @@
 [
   {
-    "listing": "/people.html",
+    "listing": "/people/alumni.html",
     "items": [
-      "/people/PI/deng_bin.html",
-      "/people/undergrad-students/abdelkebir_ouaad.html",
-      "/people/undergrad-students/gelbstein_jessica.html",
-      "/people/undergrad-students/kling_duncan.html",
-      "/people/grad-students/sharma_priya.html"
+      "/people/alumni/postdoc/mireles_miguel.html"
     ]
   },
   {
@@ -20,18 +16,13 @@
     ]
   },
   {
-    "listing": "/research.html",
+    "listing": "/people.html",
     "items": [
-      "/research/researchthemes/mrelastography.html",
-      "/research/researchthemes/nearinfraredopticalimaging.html",
-      "/research/researchthemes/quantitative-modeling.html",
-      "/research/researchthemes/quantitativemodeling.html"
-    ]
-  },
-  {
-    "listing": "/people/alumni.html",
-    "items": [
-      "/people/alumni/postdoc/mireles_miguel.html"
+      "/people/PI/deng_bin.html",
+      "/people/undergrad-students/abdelkebir_ouaad.html",
+      "/people/undergrad-students/gelbstein_jessica.html",
+      "/people/undergrad-students/kling_duncan.html",
+      "/people/grad-students/sharma_priya.html"
     ]
   }
 ]

@@ -1,0 +1,41 @@
+---
+title: "MR Elastography and Multiparametric MRI"
+toc: false
+bibliography: ../publications.bib
+csl: ../apa.csl
+citeproc: false
+filters:
+  - _sort-publications.lua
+nocite: |
+  @Deng2026GliomaMRE
+  @Deng2021BreastMRE
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../research.html">Research</a></li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+The mechanical properties of biological tissues reflect their underlying microstructure, composition, and physiological state. Magnetic resonance elastography (MRE) uses MRI to visualize the propagation of mechanical waves through tissue and quantitatively characterize its biomechanical properties, including stiffness and viscosity. By integrating MRE with other quantitative MRI techniques sensitive to tissue microstructure, composition, and function, we aim to establish multiparametric imaging biomarkers that provide a more comprehensive characterization of tissue health and disease.
+
+Our technology development focuses on advancing MRE acquisition strategies, mechanical excitation methods, and computational tools for biomechanical property quantification. Of particular interest is functional magnetic resonance elastography (fMRE), an emerging technique that explores brain biomechanical changes associated with neuronal activity as a complementary contrast mechanism to conventional functional MRI. Our work on [rapid functionally mediated changes in human brain viscoelasticity](https://archive.ismrm.org/2021/1031.html) and [stimulus-interleaved MRE acquisition](https://archive.ismrm.org/2022/0591.html) investigates how mechanical signatures of brain activity can be captured with improved temporal resolution and sensitivity.
+
+A major clinical focus of our research is developing multimodal, multiparametric imaging approaches incorporating MRE for treatment response assessment in [breast](https://cds.ismrm.org/protected/21MProceedings/PDFfiles/0061.html) and brain cancers. In particular, distinguishing true tumor progression from pseudoprogression in patients with glioblastoma remains a significant challenge, as both can present similar appearances on conventional MRI despite fundamentally different underlying biological processes. Through our [NIH-funded research](https://reporter.nih.gov/project-details/11072030), we investigate whether quantitative biomechanical biomarkers can complement existing MRI contrasts to improve the differentiation of these conditions. Our [preliminary findings](https://echo.ismrm.org/abstracts/view/453156c2-0437-491e-8d86-453db921e94e) provide a foundation for developing and validating multiparametric imaging biomarkers that could enable more reliable treatment response assessment and guide personalized therapeutic decisions.
+
+![Longitudinal multiparametric MRI and MRE at baseline and follow-up after radiotherapy in a patient with glioma. Source: Deng et al., ISMRM (2026).](images/PD_mpMRI_longitudinal.png){fig-alt="Baseline and follow-up brain images show contrast-enhanced T1, FLAIR, apparent diffusion coefficient, relative cerebral blood volume, and MRE maps."}
+
+Beyond oncology, we are expanding these approaches to investigate biomechanical and microstructural alterations associated with traumatic brain injury, aging, and neurodegenerative diseases. Our goal is to develop sensitive quantitative imaging biomarkers for early detection, longitudinal monitoring of disease progression, and assessment of recovery or response to intervention.
+
+## Selected Publications
+
+::: {#refs .research-references}
+<!-- Keep this citation in sync with Mishra2022NeuronalActivityMRE; CSL does not render co-first markers. -->
+::: {#ref-Mishra2022NeuronalActivityMRE .csl-entry}
+Mishra\*, S., Deng\*, B., Hoge, W. S., Tie, Y., Annio, G., Sinkus, R., & Patz, S. (2022). Imaging neuronal activity at fast timescales in humans using MR elastography. *Joint Annual Meeting of ISMRM-ESMRMB and ISMRT*, 0591. <https://doi.org/10.58530/2022/0591>
+:::
+
+:::

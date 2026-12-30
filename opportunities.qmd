@@ -50,7 +50,7 @@ Interested candidates should email their CV and a brief statement of research in
 :::
 ::: {.opp-side}
 ```{=html}
-<div class="btns"><a class="primary" href="mailto:bindeng@umass.edu">Apply Now</a></div>
+<div class="btns"><a href="mailto:bindeng@umass.edu">Apply Now</a></div>
 ```
 :::
 ::::
@@ -107,7 +107,7 @@ For formal application procedures, deadlines, and eligibility requirements, plea
 :::
 ::: {.opp-side}
 ```{=html}
-<div class="btns"><a class="primary" href="https://www.umass.edu/engineering/biomedical-engineering">Learn More about BME at UMass Amherst</a><a class="primary" href="https://www.umass.edu/graduate/apply/how-apply">Apply Now</a></div>
+<div class="btns"><a href="https://www.umass.edu/engineering/biomedical-engineering">Learn More about BME at UMass Amherst</a><a href="https://www.umass.edu/graduate/apply/how-apply">Apply Now</a></div>
 ```
 :::
 ::::
@@ -129,7 +129,7 @@ Interested students should email Dr. Deng with a résumé and a brief descriptio
 :::
 ::: {.opp-side}
 ```{=html}
-<div class="btns"><a class="primary" href="mailto:bindeng@umass.edu">Find Your Research Match</a></div>
+<div class="btns"><a href="mailto:bindeng@umass.edu">Find Your Research Match</a></div>
 ```
 :::
 ::::

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Quantitative Modeling – TRANSMIT Lab</title>
+<title>MR Elastography and Multiparametric MRI – TRANSMIT Lab</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,27 +26,47 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
-<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../">
-<link href="../../images/transmitlabwhite.png" rel="icon" type="image/png">
-<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-7780143d8741e8bd7938b94e4f3542e9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../images/transmitlabwhite.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-0af915005ca80380ca9c6da3f6ad0c62.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -86,17 +106,19 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
 
 
 
-<meta property="og:title" content="Quantitative Modeling – TRANSMIT Lab">
-<meta property="og:description" content="Statistics">
-<meta property="og:image" content="https://transmit.uma.edu/research/researchthemes/project.jpg">
+<meta property="og:title" content="MR Elastography and Multiparametric MRI – TRANSMIT Lab">
+<meta property="og:description" content="The TRANSMIT Lab develops quantitative, multimodal imaging and sensing technologies for noninvasive diagnosis and treatment monitoring.">
+<meta property="og:image" content="https://transmit.uma.edu/research/images/PD_mpMRI_longitudinal.png">
 <meta property="og:site_name" content="TRANSMIT Lab">
-<meta property="og:image:height" content="2400">
-<meta property="og:image:width" content="2400">
-<meta name="twitter:title" content="Quantitative Modeling – TRANSMIT Lab">
-<meta name="twitter:description" content="Statistics">
-<meta name="twitter:image" content="https://transmit.uma.edu/research/researchthemes/project.jpg">
+<meta property="og:image:alt" content="Baseline and follow-up brain images show contrast-enhanced T1, FLAIR, apparent diffusion coefficient, relative cerebral blood volume, and MRE maps.">
+<meta property="og:image:height" content="695">
+<meta property="og:image:width" content="1813">
+<meta name="twitter:title" content="MR Elastography and Multiparametric MRI – TRANSMIT Lab">
+<meta name="twitter:description" content="The TRANSMIT Lab develops quantitative, multimodal imaging and sensing technologies for noninvasive diagnosis and treatment monitoring.">
+<meta name="twitter:image" content="https://transmit.uma.edu/research/images/PD_mpMRI_longitudinal.png">
 <meta name="twitter:creator" content="@bindeng">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Baseline and follow-up brain images show contrast-enhanced T1, FLAIR, apparent diffusion coefficient, relative cerebral blood volume, and MRE maps.">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -106,11 +128,11 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../../images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo light-content">
-    <img src="../../images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo dark-content">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo light-content">
+    <img src="../images/transmitlabwhite.png" alt="TRANSMIT Lab" class="navbar-logo dark-content">
     </a>
-    <a class="navbar-brand" href="../../index.html">
+    <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">TRANSMIT Lab</span>
     </a>
   </div>
@@ -120,31 +142,31 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../news.html"> 
+    <a class="nav-link" href="../news.html"> 
 <span class="menu-text">News</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../people.html"> 
+    <a class="nav-link" href="../people.html"> 
 <span class="menu-text">People</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../research.html"> 
+    <a class="nav-link" href="../research.html"> 
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../publications.html"> 
+    <a class="nav-link" href="../publications.html"> 
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../resources.html"> 
+    <a class="nav-link" href="../resources.html"> 
 <span class="menu-text">Resources</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../opportunities.html"> 
+    <a class="nav-link" href="../opportunities.html"> 
 <span class="menu-text">Opportunities</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../contact.html"> 
+    <a class="nav-link" href="../contact.html"> 
 <span class="menu-text">Contact</span></a>
   </li>  
 </ul>
@@ -165,8 +187,7 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Quantitative Modeling</h1>
-<p class="subtitle lead">Statistics</p>
+<h1 class="title">MR Elastography and Multiparametric MRI</h1>
 </div>
 
 
@@ -185,32 +206,35 @@ gtag('config', 'G-K5TXS64QLN', { 'anonymize_ip': true});
 
 <nav aria-label="breadcrumb">
   <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
-    <li class="breadcrumb-item"><a href="../../research.html">Research</a></li>
-    <li class="breadcrumb-item active" aria-current="page">Quantitative Modeling</li>
+    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../research.html">Research</a></li>
+    <li class="breadcrumb-item active" aria-current="page">MR Elastography and Multiparametric MRI</li>
   </ol>
 </nav>
-<style>#title-block-header { display: none; }</style>
-<header class="profile-head">
-<img src="project.jpg" alt="Photo of Quantitative Modeling">
-<div class="profile-id">
-<h1>
-Quantitative Modeling
-</h1>
-<p class="role">
-Statistics
-</p>
-<p class="blurb">
-Brief Subtitle
-</p>
-<div class="plinks">
-
+<p>The mechanical properties of biological tissues reflect their underlying microstructure, composition, and physiological state. Magnetic resonance elastography (MRE) uses MRI to visualize the propagation of mechanical waves through tissue and quantitatively characterize its biomechanical properties, including stiffness and viscosity. By integrating MRE with other quantitative MRI techniques sensitive to tissue microstructure, composition, and function, we aim to establish multiparametric imaging biomarkers that provide a more comprehensive characterization of tissue health and disease.</p>
+<p>Our technology development focuses on advancing MRE acquisition strategies, mechanical excitation methods, and computational tools for biomechanical property quantification. Of particular interest is functional magnetic resonance elastography (fMRE), an emerging technique that explores brain biomechanical changes associated with neuronal activity as a complementary contrast mechanism to conventional functional MRI. Our work on <a href="https://archive.ismrm.org/2021/1031.html">rapid functionally mediated changes in human brain viscoelasticity</a> and <a href="https://archive.ismrm.org/2022/0591.html">stimulus-interleaved MRE acquisition</a> investigates how mechanical signatures of brain activity can be captured with improved temporal resolution and sensitivity.</p>
+<p>A major clinical focus of our research is developing multimodal, multiparametric imaging approaches incorporating MRE for treatment response assessment in <a href="https://cds.ismrm.org/protected/21MProceedings/PDFfiles/0061.html">breast</a> and brain cancers. In particular, distinguishing true tumor progression from pseudoprogression in patients with glioblastoma remains a significant challenge, as both can present similar appearances on conventional MRI despite fundamentally different underlying biological processes. Through our <a href="https://reporter.nih.gov/project-details/11072030">NIH-funded research</a>, we investigate whether quantitative biomechanical biomarkers can complement existing MRI contrasts to improve the differentiation of these conditions. Our <a href="https://echo.ismrm.org/abstracts/view/453156c2-0437-491e-8d86-453db921e94e">preliminary findings</a> provide a foundation for developing and validating multiparametric imaging biomarkers that could enable more reliable treatment response assessment and guide personalized therapeutic decisions.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/PD_mpMRI_longitudinal.png" class="img-fluid figure-img" alt="Baseline and follow-up brain images show contrast-enhanced T1, FLAIR, apparent diffusion coefficient, relative cerebral blood volume, and MRE maps."></p>
+<figcaption>Longitudinal multiparametric MRI and MRE at baseline and follow-up after radiotherapy in a patient with glioma. Source: Deng et al., ISMRM (2026).</figcaption>
+</figure>
+</div>
+<p>Beyond oncology, we are expanding these approaches to investigate biomechanical and microstructural alterations associated with traumatic brain injury, aging, and neurodegenerative diseases. Our goal is to develop sensitive quantitative imaging biomarkers for early detection, longitudinal monitoring of disease progression, and assessment of recovery or response to intervention.</p>
+<section id="selected-publications" class="level2">
+<h2 class="anchored" data-anchor-id="selected-publications">Selected Publications</h2>
+<div id="refs" class="research-references references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<!-- Keep this citation in sync with Mishra2022NeuronalActivityMRE; CSL does not render co-first markers. -->
+<div id="ref-Deng2026GliomaMRE" class="csl-entry" role="listitem">
+Deng, B., Viera, M., Hoge, W. S., Sinkus, R., Gerstner, E. R., &amp; Patz, S. (2026). Preliminary findings in differentiating pseudoprogression from true progression in high-grade gliomas using <span>MR</span> elastography. <em>2026 <span>ISMRM-ISMRT</span> Annual Meeting and Exhibition</em>, 304-03-005. <a href="https://echo.ismrm.org/abstracts/view/453156c2-0437-491e-8d86-453db921e94e">https://echo.ismrm.org/abstracts/view/453156c2-0437-491e-8d86-453db921e94e</a>
+</div>
+<div id="ref-Mishra2022NeuronalActivityMRE" class="csl-entry" role="listitem">
+Mishra*, S., Deng*, B., Hoge, W. S., Tie, Y., Annio, G., Sinkus, R., &amp; Patz, S. (2022). Imaging neuronal activity at fast timescales in humans using MR elastography. <em>Joint Annual Meeting of ISMRM-ESMRMB and ISMRT</em>, 0591. <a href="https://doi.org/10.58530/2022/0591" class="uri">https://doi.org/10.58530/2022/0591</a>
+</div>
+<div id="ref-Deng2021BreastMRE" class="csl-entry" role="listitem">
+Deng, B., Saksena, M., Isakoff, S. J., Sinkus, R., Patz, S., &amp; Carp, S. A. (2021). Multimodal magnetic resonance elastography and optical imaging of breast cancer. <em>Annual Meeting of the International Society for Magnetic Resonance in Medicine (<span>ISMRM</span>)</em>, 0061. <a href="https://archive.ismrm.org/2021/0061.html">https://archive.ismrm.org/2021/0061.html</a>
 </div>
 </div>
-</header>
-<p>Content…</p>
-<section id="related-publications" class="level2">
-<h2 class="anchored" data-anchor-id="related-publications">Related Publications</h2>
 
 
 </section>
@@ -730,7 +754,7 @@ Brief Subtitle
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><img src="../../images/umass.jpg" alt="University of Massachusetts Amherst" class="footer-logo"></p>
+<p><img src="../images/umass.jpg" alt="University of Massachusetts Amherst" class="footer-logo"></p>
 </div>   
     <div class="nav-footer-center">
 <p>TRANSMIT Lab<br>Life Sciences Laboratories<br>University of Massachusetts Amherst<br>© 2026 Bin Deng</p>
@@ -738,7 +762,7 @@ Brief Subtitle
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
-    <a class="nav-link" href="../../contact.html">
+    <a class="nav-link" href="../contact.html">
       <i class="bi bi-envelope" role="img" aria-label="Contact">
 </i> 
     </a>

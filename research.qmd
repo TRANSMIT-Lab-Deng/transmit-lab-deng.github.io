@@ -1,12 +1,7 @@
 ---
-description: "Research areas and funded projects of the TRANSMIT Lab: communicative behavior, mental health, social interaction, research methodology, and computational tools."
+description: "Research themes in multimodal imaging, computational modeling, and wearable sensing at the TRANSMIT Lab."
 pagetitle: "Research"
 toc: false
-listing:
-  - id: research
-    contents: "research/researchthemes/*.qmd"
-    template: people/_card.ejs
-    sort: sortby
 ---
 
 ```{=html}
@@ -20,61 +15,50 @@ listing:
 
 ## Research
 
-Our research integrates optical imaging, magnetic
-resonance elastography, computational modeling,
-and advanced image analysis to characterize
-vascular, metabolic, and biomechanical tissue
-properties. Click a research theme to learn more.
+Our research brings together near-infrared optical imaging, magnetic resonance elastography, computational modeling, artificial intelligence, and wearable sensing to uncover the physiological and biomechanical properties of living tissues beyond what conventional anatomical imaging can reveal. We develop technologies that address unmet clinical needs in cancer, women’s health, and neuroimaging while expanding the frontiers of personalized health assessment and longitudinal monitoring. Explore our current research themes below.
 
-::: {.research}
-:::{#research}
-:::
-:::
-
+::: {.research-grid}
+::: {.research-card}
 ```{=html}
-<style>
-/* Research cards: one per row, full width, image on the left like the Lab Director card */
-.quarto-listing .list.grid,
-.quarto-listing [class*="-grid"] {
-  grid-template-columns: 1fr !important;
-}
-.quarto-listing .list.grid > * {
-  grid-column: 1 / -1 !important;
-}
-.quarto-listing .card,
-.quarto-listing [class*="-card"] {
-  max-width: none !important;
-  width: 100%;
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: stretch;
-  overflow: hidden;
-}
-/* image area: fixed width on the left */
-.quarto-listing .card > :first-child,
-.quarto-listing [class*="-card"] > :first-child {
-  flex: 0 0 160px;
-  width: 160px !important;
-  height: 160px !important;
-  aspect-ratio: auto !important;
-  padding: 0 !important;
-  margin: 0 !important;
-}
-.quarto-listing .card img,
-.quarto-listing [class*="-card"] img {
-  width: 100% !important;
-  height: 100% !important;
-  max-height: none;
-  object-fit: cover;
-}
-/* text area: fills the rest and sits in the middle */
-.quarto-listing .card > :last-child,
-.quarto-listing [class*="-card"] > :last-child {
-  flex: 1 1 auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 16px 22px;
-}
-</style>
+<img src="research/images/thumbnail_theme1.png" class="research-thumbnail research-thumbnail-contain" alt="Optical image of breast tissue with regions marked by arrows.">
 ```
+
+::: {.research-card-body}
+### [Multimodal Optical Breast Imaging](research/optical-imaging.qmd)
+Combining optical and anatomical imaging to study breast cancer and treatment response.
+:::
+:::
+
+::: {.research-card}
+```{=html}
+<img src="research/images/thumbnail_theme2-transparent.png" class="research-thumbnail research-thumbnail-contain" alt="Axial magnetic resonance image of the brain.">
+```
+
+::: {.research-card-body}
+### [MR Elastography and Multiparametric MRI](research/mr-elastography.qmd)
+Developing MR elastography and multiparametric MRI to investigate tissue mechanics, brain function, and treatment response.
+:::
+:::
+
+::: {.research-card}
+```{=html}
+<img src="research/images/thumbnail_theme3.png" class="research-thumbnail research-thumbnail-contain" alt="Color-coded computational image of breast tissue.">
+```
+
+::: {.research-card-body}
+### [Computational Imaging](research/computational-imaging.qmd)
+Modeling light transport and using deep learning to reconstruct quantitative images.
+:::
+:::
+
+::: {.research-card}
+```{=html}
+<img src="research/images/thumbnail_theme4.svg" class="research-thumbnail" alt="Conceptual illustration of a wearable optical sensor and a signal over time.">
+```
+
+::: {.research-card-body}
+### [Wearable Sensing](research/wearable-sensing.qmd)
+Exploring wearable optical sensing for breast cancer, lactation health, and personalized monitoring.
+:::
+:::
+:::

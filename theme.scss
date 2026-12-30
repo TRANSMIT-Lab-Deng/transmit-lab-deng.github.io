@@ -150,10 +150,7 @@ h1, h2, h3, .h1, .h2, .h3 { letter-spacing: -0.01em; }
 .opp-side > p { color: $muted; font-size: 1rem; margin: 0 0 1rem; }
 .opp-body p { margin: 0 0 0.8rem; }
 .opp-body p:last-child { margin-bottom: 0; }
-.opp-side .btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-.opp-side .btns a { display: inline-block; padding: 9px 18px; border-radius: 999px; font-weight: 600; font-size: 0.98rem; border: 1.5px solid $ink; color: $ink; background: transparent; text-decoration: none; transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.2s, color 0.2s; }
-.opp-side .btns a.primary { background: $ink; color: #fff; }
-.opp-side .btns a:hover { transform: translateY(-1.5px); box-shadow: 0 6px 14px rgba($ink, 0.14); background: #2e2b27; border-color: #2e2b27; color: #fff; }
+.opp-side .btns { display: flex; flex-wrap: wrap; gap: 14px; }
 
 // ---------- publications page ----------
 .pub-card { border-color: $line !important; border-radius: 14px !important; scroll-margin-top: 96px; }   // clears the fixed navbar when a link lands on a card
@@ -197,6 +194,25 @@ h1, h2, h3, .h1, .h2, .h3 { letter-spacing: -0.01em; }
 .alumni-list .name { font-weight: 600; }
 #quarto-content main h3 .count { display: inline-block; font-family: $font-family-sans-serif; font-size: 0.8rem; font-weight: 600; color: $muted; border: 1.5px solid $line; border-radius: 999px; padding: 0.05rem 0.55rem; margin-left: 0.5rem; vertical-align: 0.25em; }
 @media (max-width: 640px) { .ra-list, .alumni-list { columns: 1; } .director .person-card { flex-direction: column; max-width: none; } .director .pc-photo { width: 100%; } }
+
+// ---------- research ----------
+.research-grid { display: grid; gap: 1rem; margin: 1.4rem 0 2rem; }
+.research-card { position: relative; display: flex; align-items: center; gap: 1.5rem; background: #fff; border: 1px solid $line; border-left: 4px solid $col-mh; border-radius: 14px; padding: 1rem; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.research-card:nth-child(2) { border-left-color: $col-cs; }
+.research-card:nth-child(3) { border-left-color: $col-ip; }
+.research-card:nth-child(4) { border-left-color: $col-comm; }
+.research-card:hover, .research-card:focus-within { transform: translateY(-3px); box-shadow: 0 8px 20px rgba($ink, 0.1); }
+.research-thumbnail { display: block; flex: 0 0 190px; width: 190px; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
+.research-thumbnail-contain { object-fit: contain; }
+.research-card-body { padding: 0.4rem 0.5rem 0.4rem 0; }
+.research-card h3 { margin: 0 0 0.4rem; font-size: 1.2rem; }
+.research-card h3 a { text-decoration: none; }
+.research-card h3 a:not(.anchorjs-link)::after { content: ""; position: absolute; inset: 0; }
+.research-card-body p { margin: 0; color: $muted; }
+.research-detail-figure { display: block; width: min(100%, 520px); margin: 1.8rem auto; border-radius: 14px; }
+.research-references .csl-entry + .csl-entry { margin-top: 1rem; }
+@media (max-width: 560px) { .research-card { flex-direction: column; align-items: stretch; gap: 0.8rem; } .research-thumbnail { flex-basis: auto; width: 100%; max-height: 220px; } }
+@media (prefers-reduced-motion: reduce) { .research-card { transition: none; } .research-card:hover, .research-card:focus-within { transform: none; } }
 
 // ---------- people profiles ----------
 .profile-head { display: flex; align-items: center; gap: 28px; padding: 6px 0 24px; margin-bottom: 1.4rem; border-bottom: 1px solid $line; }

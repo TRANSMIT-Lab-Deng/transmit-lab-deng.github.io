@@ -1,0 +1,37 @@
+---
+title: "Computational Imaging"
+toc: false
+bibliography: ../publications.bib
+csl: ../apa.csl
+citeproc: false
+filters:
+  - _sort-publications.lua
+nocite: |
+  @patel2026
+  @deng2023
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../research.html">Research</a></li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+
+A central challenge in quantitative biomedical imaging is extracting accurate, spatially resolved information about tissue properties from indirect and often incomplete measurements. Our research combines physics-based modeling, numerical simulations, and artificial intelligence to understand imaging contrast mechanisms and overcome fundamental limitations in image reconstruction.
+
+Realistic computational models play an important role in connecting imaging physics with instrumentation design and algorithm development. We employ Monte Carlo simulations and finite element modeling to investigate light propagation in heterogeneous biological tissues, optimize measurement strategies, and evaluate imaging performance. Recognizing the importance of anatomical complexity in optical breast imaging, we developed [DigiBreast](https://mcx.space/wiki/index.cgi?DigiBreast), an openly available library of realistic three-dimensional digital breast phantoms derived from dual-energy mammography. These computational models provide a controlled environment for investigating the interplay between tissue anatomy, optical contrast, and image reconstruction, overcoming the lack of ground-truth tissue properties in clinical imaging studies.
+
+Solving ill-posed imaging inverse problems often involves trade-offs between computational efficiency, spatial resolution, and quantitative accuracy. Our [FDU-Net framework](https://doi.org/10.1109/TMI.2023.3252576) demonstrated that deep learning can substantially accelerate three-dimensional diffuse optical image reconstruction while improving lesion contrast recovery. More recently, our [iDOT framework](https://papers.miccai.org/miccai-2026-sat/Deep_Brea3th_037.html) introduces implicit neural representations to overcome the scalability limitations of conventional deep learning architectures. With 99.7% fewer trainable parameters than competing models, iDOT reconstructs volumetric images at 1 mm isotropic voxel spacing while improving contrast recovery and localization of small lesions in simulation studies. Its exceptionally lightweight architecture opens opportunities for high-resolution, real-time image reconstruction on resource-constrained computing platforms. The [source code and trained model](https://github.com/TRANSMIT-Lab-Deng/iDOT) are publicly available.
+
+![FDU-Net architecture and example optical image reconstructions compared with other methods.](images/FDmU-Net.png){fig-alt="Diagram of the FDmU-Net architecture and a comparison of optical image reconstructions with ground truth and other methods."}
+
+The computational challenges addressed in diffuse optical tomography extend well beyond optical imaging. Similar neural representation and physics-informed learning strategies hold promise for other imaging inverse problems, including the recovery of spatially heterogeneous tissue viscoelastic properties from mechanical wave measurements in magnetic resonance elastography (MRE). Developing computational methods that are transferable across imaging modalities represents an important direction of our research, with the potential to make quantitative biomedical imaging faster, more accurate, and more accessible.
+
+## Selected Publications
+
+::: {#refs .research-references}
+:::

@@ -1,0 +1,40 @@
+---
+title: "Multimodal Optical Breast Imaging"
+toc: false
+bibliography: ../publications.bib
+csl: ../apa.csl
+citeproc: false
+filters:
+  - _sort-publications.lua
+nocite: |
+  @deng2024
+  @deng2015a
+  @zimmermann2017
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../research.html">Research</a></li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+
+Conventional breast imaging primarily relies on anatomical features to identify and characterize suspicious lesions. Yet many hallmarks of cancer, including altered vascularization, oxygen metabolism, and tissue composition, are not readily captured by anatomical imaging alone. Near-infrared (NIR) light can penetrate several centimeters into breast tissue, enabling noninvasive quantification of oxygenated and deoxygenated hemoglobin, water, and lipid content. Complementary diffuse optical techniques can further assess tissue blood flow, offering a rich set of functional biomarkers for breast cancer characterization.
+
+We develop NIR diffuse optical tomography (DOT) technologies to generate three-dimensional, quantitative maps of breast tissue physiology. Our research encompasses multi-wavelength optical instrumentation, high-density spatial sampling, dynamic hemodynamic imaging, and advanced computational image reconstruction. By [integrating DOT with digital breast tomosynthesis (DBT)](https://doi.org/10.1117/1.JBO.22.4.046008) and other anatomical imaging modalities, we [leverage structural information to improve the quantification accuracy](https://doi.org/10.1364/BOE.6.002366) of optical image reconstruction while adding functional contrast to conventional breast images.
+
+![Multimodal tomographic optical breast imaging (TOBI) system integrated with clinical digital breast tomosynthesis (DBT). Source: Zimmermann et al. (2017).](images/TOBI_system.png){fig-alt="Optical source and detector probes, a breast tomosynthesis scanner, optical fibers, and imaging instrumentation."}
+
+A major focus of our research is identifying functional imaging biomarkers that enable early assessment of breast cancer response to neoadjuvant therapy, potentially before meaningful anatomical changes become apparent. Our [longitudinal clinical study](https://doi.org/10.1117/1.JBO.29.6.066001) identified hemoglobin-based and compression-induced hemodynamic biomarkers associated with pathological treatment outcomes as early as after the first or second cycle of chemotherapy, highlighting the potential of functional optical imaging to inform individualized treatment strategies.
+
+![Representative DBT images and DOT-derived total hemoglobin maps at baseline and before the third chemotherapy cycle for a non-responder and a responder. Source: Deng et al. (2025).](images/BreastImaging_monitoring.png){fig-alt="Breast tomosynthesis images and optical total hemoglobin maps compare baseline with pre-cycle 3 for a non-responder and a responder."}
+
+Building on these technological and clinical advances, our ongoing NIH-funded [DeepTOBIDx project](https://reporter.nih.gov/project-details/11163418) brings together high-density, multispectral optical instrumentation and [deep learning-based image reconstruction](https://doi.org/10.1109/TMI.2023.3252576) to address longstanding challenges in imaging resolution, lesion contrast recovery, and computational efficiency. We aim to make quantitative functional breast imaging more accurate, accessible, and compatible with clinical workflows, ultimately advancing its utility in breast cancer diagnosis and personalized treatment management.
+
+## Selected Publications
+
+::: {#refs .research-references}
+:::

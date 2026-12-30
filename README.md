@@ -7,7 +7,7 @@ This is a Quarto website. Edit the source files, not the generated site in
 
 - Root `.qmd` files: main website pages.
 - `people/`: profiles, alumni data, and shared profile templates.
-- `research/researchthemes/`: research-theme pages and images.
+- `research/`: research-theme pages; `research/images/` contains their illustrations.
 - `posts/`: news posts, one directory per post named `YYYYMMDD_` followed by a
   descriptive handle (for example, `20260801_PIStarts`).
 - `publications.bib`: publication data.

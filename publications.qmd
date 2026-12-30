@@ -22,10 +22,7 @@ execute:
 ```
 
 ## Publications
-
 [* indicates co-first or co-senior authorship.]{style="font-size:0.9rem; color:#6d675f;"}
-
-
 ```{r setup}
 library(tidyverse)
 library(RefManageR)

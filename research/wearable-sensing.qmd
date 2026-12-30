@@ -1,0 +1,20 @@
+---
+title: "Wearable Sensing"
+toc: false
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../research.html">Research</a></li>
+    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
+  </ol>
+</nav>
+```
+
+Recent advances in miniaturized optoelectronics, integrated circuits, and low-power wireless communication have created new opportunities to bring sophisticated physiological sensing technologies beyond the clinical setting. Our research leverages these advances to develop compact, flexible, and wearable optical sensing platforms capable of noninvasively monitoring tissue hemodynamics, oxygenation, and metabolism. Near-infrared optical sensing complements conventional wearable technologies by providing quantitative physiological information from deeper tissues beyond commonly measured vital signs and physical activity.
+
+A particular focus of our research is women's health, including breast cancer treatment monitoring and lactation health. Clinical imaging provides valuable but infrequent snapshots of tissue physiology, leaving much of the temporal evolution between clinical visits unobserved. Wearable technologies offer the opportunity to capture these changes through frequent measurements in everyday settings. Building on flexible near-infrared spectroscopy platforms such as [FlexNIRS](https://doi.org/10.1016/j.neuroimage.2022.119216) and its [recent multispectral advancements](https://doi.org/10.1117/1.JBO.31.10.106006), we investigate physiological changes associated with therapeutic response, lactation, and other aspects of breast health.
+
+The utility of wearable sensing extends beyond the ability to collect physiological data continuously. Advanced signal processing and AI-based methods are essential for mitigating measurement artifacts, accounting for interindividual variability, and identifying meaningful physiological changes over time. Integrating wearable sensing with computational intelligence and digital health tools offers the potential to shift health assessment from episodic clinical measurements toward longitudinal, individualized monitoring, with applications spanning precision medicine, disease prevention, and everyday health and well-being.

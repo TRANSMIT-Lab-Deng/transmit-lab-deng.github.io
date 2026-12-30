@@ -2,6 +2,7 @@
 title: Bin Deng
 sortby: '1'
 subtitle: Lab Director
+program_newline: true
 program: Associate Professor of Biomedical Engineering · UMass Amherst<br />Adjunct Associate Professor of Radiology · UMass Chan Medical School
 
 image: deng_bin.jpg
@@ -27,6 +28,14 @@ links:
 ---
 
 ```{=html}
+<style>
+@media (min-width: 641px) and (max-width: 900px) {
+  .profile-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+}
+@media (min-width: 992px) {
+  .profile-head .role { white-space: nowrap; }
+}
+</style>
 <nav class="people-breadcrumb" aria-label="breadcrumb">
   <ol class="breadcrumb">
     <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>

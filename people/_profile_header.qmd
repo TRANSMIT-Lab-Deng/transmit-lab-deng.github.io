@@ -4,7 +4,8 @@
 # Profile header built from front matter: photo, name, role line, and link pills.
 m <- rmarkdown::metadata
 esc <- function(x) htmltools::htmlEscape(as.character(x))
-role <- paste(Filter(nzchar, c(m$subtitle %||% "", m$program %||% "")), collapse = " · ")
+separator <- if (isTRUE(m$program_newline)) "<br />" else " · "
+role <- paste(Filter(nzchar, c(m$subtitle %||% "", m$program %||% "")), collapse = separator)
 # Preserve explicit line breaks without allowing other HTML in profile metadata.
 role <- gsub("&lt;br /&gt;", "<br>", esc(role), fixed = TRUE)
 when <- if (!is.null(m$started)) {

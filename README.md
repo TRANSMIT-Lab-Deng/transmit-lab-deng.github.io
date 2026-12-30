@@ -15,6 +15,9 @@ This is a Quarto website. Edit the source files, not the generated site in
 - `_freeze/`: Quarto's cached execution results; keep these for frozen renders.
 - `docs/`: generated website output, committed for publication.
 
+People profiles can set `program_newline: true` to place the program on a new
+line in the profile header.
+
 Publication entries in `publications.bib` use a `label` field for the
 Publications page filter: `Journal Publication`, `Conference Proceeding`, or
 `Meeting Abstract`. Re-render the Publications page and affected People profiles
